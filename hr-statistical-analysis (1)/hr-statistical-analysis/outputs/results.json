@@ -1,0 +1,316 @@
+{
+  "n_rows": 1000,
+  "n_cols": 17,
+  "attrition_rate": 17.7,
+  "desc": {
+    "age": {
+      "mean": 33.912,
+      "median": 34.0,
+      "std": 7.131,
+      "min": 21.0,
+      "max": 58.0,
+      "skewness": 0.179
+    },
+    "years_at_company": {
+      "mean": 6.576,
+      "median": 6.1,
+      "std": 3.953,
+      "min": 0.1,
+      "max": 15.0,
+      "skewness": 0.244
+    },
+    "total_experience": {
+      "mean": 8.833,
+      "median": 9.1,
+      "std": 4.649,
+      "min": 0.1,
+      "max": 21.3,
+      "skewness": -0.076
+    },
+    "monthly_salary": {
+      "mean": 56939.096,
+      "median": 55000.0,
+      "std": 20716.829,
+      "min": 17000.0,
+      "max": 241074.0,
+      "skewness": 1.43
+    },
+    "overtime_hours": {
+      "mean": 10.737,
+      "median": 9.0,
+      "std": 8.169,
+      "min": 0.0,
+      "max": 60.0,
+      "skewness": 1.609
+    },
+    "training_hours": {
+      "mean": 31.743,
+      "median": 31.0,
+      "std": 13.793,
+      "min": 0.0,
+      "max": 76.0,
+      "skewness": 0.072
+    },
+    "absenteeism_days": {
+      "mean": 4.648,
+      "median": 4.0,
+      "std": 2.467,
+      "min": 0.0,
+      "max": 30.0,
+      "skewness": 2.287
+    },
+    "satisfaction_score": {
+      "mean": 6.875,
+      "median": 6.9,
+      "std": 1.353,
+      "min": 1.9,
+      "max": 10.0,
+      "skewness": -0.181
+    },
+    "performance_rating": {
+      "mean": 4.125,
+      "median": 4.0,
+      "std": 0.681,
+      "min": 2.0,
+      "max": 5.0,
+      "skewness": -0.275
+    },
+    "promotions_last5": {
+      "mean": 0.788,
+      "median": 1.0,
+      "std": 0.891,
+      "min": 0.0,
+      "max": 4.0,
+      "skewness": 1.048
+    }
+  },
+  "outliers": {
+    "monthly_salary": {
+      "iqr_outliers": 23,
+      "zscore>3_outliers": 10
+    },
+    "overtime_hours": {
+      "iqr_outliers": 45,
+      "zscore>3_outliers": 14
+    },
+    "absenteeism_days": {
+      "iqr_outliers": 13,
+      "zscore>3_outliers": 4
+    },
+    "training_hours": {
+      "iqr_outliers": 3,
+      "zscore>3_outliers": 2
+    },
+    "satisfaction_score": {
+      "iqr_outliers": 8,
+      "zscore>3_outliers": 3
+    }
+  },
+  "corr": {
+    "training_hours~performance_rating": {
+      "r": 0.3373892992660307,
+      "p": 4.802256044702466e-28,
+      "rho": 0.33146677372170336
+    },
+    "satisfaction_score~performance_rating": {
+      "r": 0.32519543431062525,
+      "p": 4.6135713375412576e-26,
+      "rho": 0.3075125598833267
+    },
+    "years_at_company~monthly_salary": {
+      "r": 0.6064999548657127,
+      "p": 1.700664445434685e-101,
+      "rho": 0.6418287575126135
+    },
+    "total_experience~monthly_salary": {
+      "r": 0.6480180224583045,
+      "p": 3.696498427859535e-120,
+      "rho": 0.6913292175642524
+    },
+    "overtime_hours~satisfaction_score": {
+      "r": -0.4072076153619445,
+      "p": 3.158111993326076e-41,
+      "rho": -0.3693701308940882
+    },
+    "overtime_hours~absenteeism_days": {
+      "r": 0.1274778031448914,
+      "p": 5.284732124824958e-05,
+      "rho": 0.08231963498086545
+    },
+    "monthly_salary~satisfaction_score": {
+      "r": 0.20518105574698423,
+      "p": 5.750242969911182e-11,
+      "rho": 0.18335169351378144
+    },
+    "performance_rating~promotions_last5": {
+      "r": 0.12124647241882469,
+      "p": 0.00012127093886207769,
+      "rho": 0.1297909053627435
+    }
+  },
+  "linreg": {
+    "slope": 0.01665969900248491,
+    "intercept": 3.5961711745641214,
+    "r2": 0.1138315392592231,
+    "p": 4.802256044702624e-28
+  },
+  "tests": [
+    {
+      "test": "T1 Salary: leavers vs stayers",
+      "method": "Welch t-test",
+      "stat": -8.257486632125271,
+      "p": 4.948057861647427e-15,
+      "effect_type": "Cohen's d",
+      "effect": -0.6067680639403946,
+      "decision": "Reject H0",
+      "interp": "Leavers earn Rs 46,856 vs 59,108 (effect medium). Mann-Whitney p=2.092e-15 agrees."
+    },
+    {
+      "test": "T2 Satisfaction: leavers vs stayers",
+      "method": "Welch t-test",
+      "stat": -10.062450493517568,
+      "p": 3.44825845193072e-20,
+      "effect_type": "Cohen's d",
+      "effect": -0.8671550674362944,
+      "decision": "Reject H0",
+      "interp": "Leavers 5.96 vs stayers 7.07 (effect large). Mann-Whitney p=6.735e-21."
+    },
+    {
+      "test": "T3 Overtime: leavers vs stayers",
+      "method": "Welch t-test",
+      "stat": 5.213468145669996,
+      "p": 4.562770935819213e-07,
+      "effect_type": "Cohen's d",
+      "effect": 0.6020704019416818,
+      "decision": "Reject H0",
+      "interp": "Leavers 14.7h vs stayers 9.9h per month (effect medium)."
+    },
+    {
+      "test": "T4 Salary: male vs female",
+      "method": "Welch t-test",
+      "stat": -0.16464675388164016,
+      "p": 0.8692565846714818,
+      "effect_type": "Cohen's d",
+      "effect": -0.010400647768253408,
+      "decision": "Fail to reject H0",
+      "interp": "Male 56,846 vs Female 57,061 (effect negligible). Raw gap only; not controlled for dept/experience."
+    },
+    {
+      "test": "T5 Performance across departments",
+      "method": "One-way ANOVA",
+      "stat": 1.5774886974545717,
+      "p": 0.15034976334212674,
+      "effect_type": "eta squared",
+      "effect": 0.009441659135247733,
+      "decision": "Fail to reject H0",
+      "interp": "Kruskal-Wallis p=0.1879. Effect small."
+    },
+    {
+      "test": "T6 Salary across departments",
+      "method": "One-way ANOVA",
+      "stat": 50.60177615547377,
+      "p": 2.058235834390991e-54,
+      "effect_type": "eta squared",
+      "effect": 0.23415715065233172,
+      "decision": "Reject H0",
+      "interp": "Department explains 23.4% of salary variance."
+    },
+    {
+      "test": "T7 Satisfaction across work modes",
+      "method": "One-way ANOVA",
+      "stat": 22.935102460018687,
+      "p": 1.8270563622934285e-10,
+      "effect_type": "eta squared",
+      "effect": 0.0439845770869966,
+      "decision": "Reject H0",
+      "interp": "Means: Hybrid 7.08, Onsite 6.58, Remote 7.29"
+    },
+    {
+      "test": "T8 Attrition vs department",
+      "method": "Chi-square",
+      "stat": 10.512680656852094,
+      "p": 0.10465673597702359,
+      "effect_type": "Cramer's V",
+      "effect": 0.10253136425919677,
+      "decision": "Fail to reject H0",
+      "interp": "dof=6. Highest attrition: Operations."
+    },
+    {
+      "test": "T9 Attrition vs overtime group",
+      "method": "Chi-square",
+      "stat": 57.29462835380443,
+      "p": 3.751785167700146e-14,
+      "effect_type": "Cramer's V",
+      "effect": 0.24346937919258343,
+      "decision": "Reject H0",
+      "interp": "Attrition: High OT (>20h) 43.5%, Normal OT (<=20h) 14.4%"
+    },
+    {
+      "test": "T10 Performance vs promotions",
+      "method": "Spearman correlation",
+      "stat": 0.1297909053627435,
+      "p": 3.844362988797525e-05,
+      "effect_type": "rho",
+      "effect": 0.1297909053627435,
+      "decision": "Reject H0",
+      "interp": "Higher-rated employees are promoted more often (rho=0.13)."
+    }
+  ],
+  "dept_attr": {
+    "Operations": 25.49,
+    "Customer Support": 20.0,
+    "Marketing": 18.48,
+    "Sales": 17.39,
+    "HR": 14.75,
+    "Engineering": 14.33,
+    "Finance": 14.0
+  },
+  "tenure_attr": {
+    "<1 yr": 40.66,
+    "1-3 yrs": 29.17,
+    "3-5 yrs": 15.66,
+    "5-10 yrs": 15.85,
+    "10+ yrs": 7.11
+  },
+  "mode_sat": {
+    "Hybrid": 7.08,
+    "Onsite": 6.58,
+    "Remote": 7.29
+  },
+  "hire_hires": {
+    "2011": 20,
+    "2012": 34,
+    "2013": 29,
+    "2014": 44,
+    "2015": 61,
+    "2016": 77,
+    "2017": 65,
+    "2018": 83,
+    "2019": 65,
+    "2020": 71,
+    "2021": 93,
+    "2022": 111,
+    "2023": 80,
+    "2024": 62,
+    "2025": 49,
+    "2026": 56
+  },
+  "dept_salary": {
+    "Operations": 49817.14,
+    "Customer Support": 39828.57,
+    "Marketing": 56059.78,
+    "Sales": 55965.84,
+    "HR": 50622.95,
+    "Engineering": 69684.3,
+    "Finance": 60675.74
+  },
+  "logit": {
+    "satisfaction_score": 0.519,
+    "monthly_salary": 0.525,
+    "overtime_hours": 1.449,
+    "years_at_company": 0.812,
+    "training_hours": 0.949,
+    "performance_rating": 1.022,
+    "promotions_last5": 1.013
+  }
+}

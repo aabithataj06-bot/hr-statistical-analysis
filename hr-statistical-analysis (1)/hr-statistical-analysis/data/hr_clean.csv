@@ -1,0 +1,1001 @@
+employee_id,age,gender,department,education,work_mode,years_at_company,total_experience,hire_date,monthly_salary,overtime_hours,training_hours,absenteeism_days,satisfaction_score,performance_rating,promotions_last5,attrition
+EMP1000,36,Female,Operations,Master,Onsite,5.4,11.9,2021-02-05,61000,4,52,1,8.6,4,0,No
+EMP1001,26,Male,Customer Support,Bachelor,Onsite,4.6,4.6,2021-11-24,25500,3,17,2,6.7,4,0,No
+EMP1002,40,Male,Engineering,Diploma,Hybrid,5.3,8.5,2021-03-14,66500,3,22,3,7.7,5,0,No
+EMP1003,41,Male,Marketing,Bachelor,Onsite,13.6,15.5,2012-11-26,69000,7,32,3,5.5,4,2,Yes
+EMP1004,21,Male,Operations,Bachelor,Hybrid,0.4,0.4,2026-02-04,25000,20,36,3,7.6,4,0,No
+EMP1005,24,Male,Sales,Bachelor,Onsite,1.2,1.6,2025-04-18,36000,16,23,3,6.9,4,0,No
+EMP1006,35,Female,Operations,Master,Hybrid,4.5,6.1,2021-12-31,42500,11,33,8,7.5,4,0,Yes
+EMP1007,32,Female,Marketing,Master,Onsite,5.0,8.7,2021-07-01,59000,7,41,5,4.4,4,0,No
+EMP1008,34,Female,Customer Support,Bachelor,Remote,6.7,11.5,2019-10-19,36500,5,59,5,7.2,5,0,Yes
+EMP1009,28,Male,Customer Support,Master,Hybrid,2.8,4.6,2023-09-12,39500,4,30,3,7.0,3,0,No
+EMP1010,41,Male,Engineering,PhD,Onsite,15.0,16.9,2011-07-04,124500,7,31,4,8.8,4,0,No
+EMP1011,40,Male,Sales,Bachelor,Onsite,5.8,9.6,2020-09-12,64000,8,53,2,6.4,5,0,No
+EMP1012,34,Female,Finance,Bachelor,Onsite,11.2,11.4,2015-04-21,64500,4,24,3,6.9,3,1,No
+EMP1013,42,Female,Engineering,Master,Onsite,4.9,8.0,2021-08-06,72000,3,13,2,8.0,5,0,No
+EMP1014,38,Male,Sales,Bachelor,Hybrid,14.8,15.5,2011-09-15,62000,7,36,5,6.5,4,1,No
+EMP1015,28,Female,Customer Support,Master,Remote,2.7,4.4,2023-10-18,37500,5,47,2,6.6,5,1,No
+EMP1016,37,Male,Engineering,Bachelor,Hybrid,8.1,12.1,2018-05-27,69500,31,37,8,6.0,5,1,No
+EMP1017,27,Male,HR,Bachelor,Hybrid,3.9,4.8,2022-08-06,36500,2,31,3,8.7,4,0,No
+EMP1018,41,Male,Operations,Master,Onsite,4.4,7.3,2022-02-05,48500,9,12,5,7.4,4,1,No
+EMP1019,34,Male,Sales,Bachelor,Hybrid,11.1,11.3,2015-05-27,61000,5,31,7,8.6,5,2,No
+EMP1020,33,Female,HR,Bachelor,Hybrid,5.0,6.4,2021-07-01,34500,16,49,4,6.3,5,1,No
+EMP1021,29,Female,Customer Support,Bachelor,Onsite,5.1,5.7,2021-05-26,31000,4,15,4,8.2,3,0,No
+EMP1022,43,Male,HR,Bachelor,Remote,9.6,14.4,2016-11-25,68500,11,29,4,5.4,3,1,No
+EMP1023,33,Male,Engineering,Bachelor,Onsite,8.2,10.3,2018-04-20,68000,4,27,3,9.5,5,1,No
+EMP1024,31,Female,Engineering,Bachelor,Hybrid,2.4,7.8,2024-02-05,61000,17,22,4,9.0,4,0,No
+EMP1025,31,Female,Customer Support,Bachelor,Remote,3.3,7.0,2023-03-14,35500,7,35,3,7.5,4,1,Yes
+EMP1026,38,Female,Engineering,Bachelor,Hybrid,4.9,8.8,2021-08-06,65000,4,38,4,8.5,4,0,No
+EMP1027,37,Male,HR,Bachelor,Onsite,6.6,9.1,2019-11-25,43500,4,38,2,6.7,4,1,Yes
+EMP1028,37,Female,Engineering,Master,Hybrid,4.7,8.5,2021-10-18,74500,17,18,3,6.6,5,0,No
+EMP1029,37,Male,Sales,Bachelor,Onsite,14.1,14.5,2012-05-28,77500,7,9,4,6.5,4,0,No
+EMP1030,50,Female,Customer Support,Bachelor,Hybrid,9.2,15.7,2017-04-20,45500,4,36,6,7.2,4,1,Yes
+EMP1031,31,Male,HR,Bachelor,Onsite,7.0,8.1,2019-07-02,44500,6,25,13,7.3,4,1,No
+EMP1032,30,Female,Customer Support,Bachelor,Hybrid,4.4,5.7,2022-02-05,27000,8,58,1,7.1,4,1,Yes
+EMP1033,28,Male,Engineering,Master,Remote,2.9,4.1,2023-08-07,64500,1,58,4,10.0,5,0,No
+EMP1034,39,Male,HR,Bachelor,Onsite,9.0,11.4,2017-07-02,54000,5,60,2,7.0,4,2,No
+EMP1035,42,Female,Operations,Diploma,Onsite,6.5,13.2,2020-01-01,43000,20,19,1,4.0,4,0,No
+EMP1036,33,Female,Sales,PhD,Hybrid,5.7,6.9,2020-10-19,66000,16,40,5,8.6,5,1,No
+EMP1037,28,Male,Engineering,Master,Onsite,3.9,4.3,2022-08-06,50500,7,44,2,5.4,4,0,No
+EMP1038,28,Female,Operations,Master,Onsite,4.2,4.8,2022-04-19,37000,17,43,6,5.1,5,1,Yes
+EMP1039,39,Female,Sales,Master,Onsite,14.8,16.5,2011-09-15,72000,7,27,1,7.4,4,1,No
+EMP1040,40,Male,Finance,Master,Onsite,5.7,10.2,2020-10-19,63500,13,50,4,7.0,5,1,No
+EMP1041,38,Male,Customer Support,Bachelor,Hybrid,8.9,13.4,2017-08-08,55500,7,32,5,5.6,5,1,No
+EMP1042,29,Male,Engineering,Bachelor,Hybrid,2.6,4.6,2023-11-24,47500,17,34,3,5.5,5,1,No
+EMP1043,36,Female,Sales,Bachelor,Onsite,7.2,8.9,2019-04-20,57000,5,10,1,5.3,4,0,No
+EMP1044,35,Male,Engineering,Bachelor,Hybrid,10.8,12.6,2015-09-14,71500,3,41,4,8.4,5,2,No
+EMP1045,36,Male,Sales,Bachelor,Onsite,5.1,7.8,2021-05-26,55500,7,28,4,8.1,5,0,No
+EMP1046,41,Female,Engineering,Bachelor,Onsite,10.0,11.8,2016-07-02,67500,8,39,6,5.6,4,0,No
+EMP1047,36,Female,Marketing,Master,Hybrid,8.0,11.6,2018-07-02,67000,7,35,3,8.5,4,1,No
+EMP1048,39,Female,Engineering,Master,Onsite,3.6,5.7,2022-11-24,64500,18,35,3,7.2,4,0,No
+EMP1049,35,Female,Marketing,Master,Hybrid,13.3,13.3,2013-03-16,95000,27,31,6,5.8,5,0,No
+EMP1050,36,Female,Engineering,Bachelor,Remote,8.0,12.6,2018-07-02,85000,28,43,3,4.3,3,1,Yes
+EMP1051,39,Female,Sales,Bachelor,Hybrid,12.4,14.9,2014-02-07,65500,6,29,3,6.3,4,0,No
+EMP1052,23,Female,Sales,Bachelor,Hybrid,1.1,1.1,2025-05-24,35000,4,12,9,6.4,4,0,No
+EMP1053,32,Male,Operations,Bachelor,Onsite,10.4,10.4,2016-02-07,64000,11,40,3,8.4,5,2,No
+EMP1054,30,Male,HR,Master,Onsite,3.9,6.8,2022-08-06,41000,6,21,4,6.5,3,0,No
+EMP1055,29,Male,Sales,Master,Onsite,4.2,4.9,2022-04-19,44500,21,13,6,4.5,4,1,No
+EMP1056,32,Female,Operations,Master,Hybrid,8.9,9.2,2017-08-08,52000,33,18,6,5.5,4,1,Yes
+EMP1057,45,Male,Finance,Master,Hybrid,7.1,12.2,2019-05-26,75000,13,36,3,5.7,5,3,No
+EMP1058,28,Male,Engineering,PhD,Onsite,3.4,5.0,2023-02-05,69000,4,31,2,7.8,4,2,No
+EMP1059,41,Female,Customer Support,Bachelor,Onsite,14.9,18.5,2011-08-10,49000,8,2,3,5.5,4,1,No
+EMP1060,21,Male,Sales,Diploma,Onsite,0.3,0.3,2026-03-12,30500,10,27,5,5.2,5,2,Yes
+EMP1061,31,Male,Engineering,Bachelor,Hybrid,7.5,7.9,2018-12-31,53000,10,48,2,7.3,5,1,No
+EMP1062,35,Female,HR,Bachelor,Hybrid,10.0,11.7,2016-07-02,54000,7,26,1,9.1,5,1,No
+EMP1063,38,Female,Engineering,Bachelor,Hybrid,12.9,14.9,2013-08-09,98500,12,30,7,10.0,5,2,No
+EMP1064,39,Male,Engineering,Bachelor,Remote,13.3,14.4,2013-03-16,85000,52,47,4,3.6,5,1,Yes
+EMP1065,40,Male,Operations,Master,Onsite,9.8,14.5,2016-09-13,60500,7,43,2,6.2,4,0,No
+EMP1066,31,Male,Engineering,Bachelor,Hybrid,4.4,6.0,2022-02-05,48000,39,46,9,5.4,3,4,Yes
+EMP1067,31,Female,Operations,Master,Hybrid,2.2,7.6,2024-04-18,48000,15,0,5,7.8,3,0,No
+EMP1068,40,Female,Customer Support,Master,Onsite,10.4,16.4,2016-02-07,55500,10,56,1,4.2,5,1,No
+EMP1069,33,Male,Marketing,Bachelor,Remote,10.3,10.7,2016-03-14,57000,6,41,1,7.6,5,1,No
+EMP1070,24,Female,Operations,Master,Onsite,1.7,2.0,2024-10-18,29000,7,66,7,5.8,5,1,No
+EMP1071,26,Male,Operations,Bachelor,Hybrid,1.7,3.7,2024-10-18,37500,2,21,5,5.1,4,1,Yes
+EMP1072,27,Male,Customer Support,Bachelor,Hybrid,2.6,3.3,2023-11-24,28000,4,7,1,5.4,3,0,No
+EMP1073,38,Female,Sales,Bachelor,Remote,9.1,12.3,2017-05-26,64500,1,32,3,7.3,4,1,No
+EMP1074,35,Male,Engineering,Master,Hybrid,12.2,12.7,2014-04-21,108500,2,28,8,8.6,5,0,No
+EMP1075,39,Male,Finance,Bachelor,Onsite,5.1,7.2,2021-05-26,51000,2,41,1,8.2,4,0,No
+EMP1076,31,Male,Finance,Bachelor,Hybrid,6.9,7.9,2019-08-08,51000,16,47,5,6.9,4,1,Yes
+EMP1077,35,Female,Engineering,Master,Hybrid,11.2,11.9,2015-04-21,82500,24,31,4,7.5,4,1,No
+EMP1078,39,Female,Marketing,Master,Hybrid,14.2,16.6,2012-04-21,80000,4,29,3,7.9,4,0,No
+EMP1079,32,Female,Engineering,Bachelor,Hybrid,3.2,6.5,2023-04-19,57500,3,39,3,6.7,4,2,No
+EMP1080,37,Male,Customer Support,Bachelor,Onsite,14.1,14.8,2012-05-28,45000,5,28,4,6.5,4,0,No
+EMP1081,29,Male,Engineering,Bachelor,Hybrid,5.4,6.2,2021-02-05,45000,17,27,2,7.1,4,0,No
+EMP1082,31,Female,Engineering,Master,Remote,8.1,8.4,2018-05-27,69500,20,47,5,7.9,4,2,No
+EMP1083,31,Male,Engineering,Bachelor,Onsite,2.4,7.7,2024-02-05,65000,12,50,3,6.4,4,2,No
+EMP1084,25,Female,Engineering,Bachelor,Hybrid,2.4,2.5,2024-02-05,45500,14,47,5,5.5,4,0,Yes
+EMP1085,38,Female,Engineering,Bachelor,Remote,10.5,11.8,2016-01-02,88000,13,30,5,7.9,4,2,No
+EMP1086,30,Male,Engineering,Bachelor,Hybrid,4.0,5.8,2022-07-01,71000,2,2,7,8.3,4,1,No
+EMP1087,34,Female,Engineering,Bachelor,Remote,7.1,10.4,2019-05-26,78500,3,30,7,9.4,4,0,No
+EMP1088,38,Male,Engineering,Bachelor,Onsite,9.7,12.5,2016-10-20,93000,31,21,5,5.0,4,0,No
+EMP1089,37,Male,Sales,Bachelor,Remote,9.6,10.9,2016-11-25,65000,8,30,9,6.8,4,2,No
+EMP1090,39,Male,Sales,Bachelor,Onsite,3.5,6.9,2022-12-30,59000,1,23,2,8.1,5,0,No
+EMP1091,33,Male,Sales,Bachelor,Hybrid,6.6,8.2,2019-11-25,64500,10,32,5,6.7,5,2,No
+EMP1092,31,Female,Sales,Bachelor,Hybrid,3.7,4.8,2022-10-19,47500,3,17,4,6.8,4,0,Yes
+EMP1093,33,Female,Engineering,Master,Hybrid,11.2,11.2,2015-04-21,93000,22,14,3,8.2,4,0,No
+EMP1094,21,Female,Engineering,Master,Remote,0.5,0.5,2025-12-30,42500,20,49,3,4.7,4,0,No
+EMP1095,23,Female,Engineering,Bachelor,Hybrid,0.9,0.9,2025-08-06,39000,16,18,2,8.5,4,0,No
+EMP1096,24,Male,Operations,Master,Hybrid,1.0,1.6,2025-06-30,32000,12,32,4,5.7,4,2,Yes
+EMP1097,27,Male,Customer Support,Bachelor,Onsite,2.3,4.2,2024-03-13,31500,17,45,4,6.6,4,0,No
+EMP1098,37,Female,Customer Support,Diploma,Hybrid,8.7,11.1,2017-10-20,33000,19,45,5,5.8,4,0,Yes
+EMP1099,27,Female,HR,Master,Hybrid,5.4,5.4,2021-02-05,45000,3,43,4,7.6,5,1,No
+EMP1100,31,Male,Finance,Master,Onsite,6.0,7.1,2020-07-01,46500,11,36,7,6.1,4,0,Yes
+EMP1101,44,Male,Sales,Master,Hybrid,3.7,10.7,2022-10-19,83000,4,42,5,8.8,5,0,No
+EMP1102,31,Male,Operations,Diploma,Remote,2.3,4.5,2024-03-13,29500,4,51,6,6.8,5,0,No
+EMP1103,40,Male,Operations,Master,Hybrid,5.7,8.3,2020-10-19,54000,27,38,6,5.1,4,0,Yes
+EMP1104,27,Female,Operations,Bachelor,Hybrid,5.2,5.2,2021-04-19,44500,18,6,7,8.2,5,0,No
+EMP1105,32,Male,Customer Support,Bachelor,Onsite,7.7,8.5,2018-10-20,39000,9,25,4,6.4,3,1,No
+EMP1106,27,Female,Sales,Bachelor,Hybrid,3.9,4.2,2022-08-06,48500,4,42,5,6.5,5,1,Yes
+EMP1107,31,Female,Operations,PhD,Onsite,4.6,5.8,2021-11-24,45000,28,23,7,3.5,3,0,No
+EMP1108,40,Female,Operations,Diploma,Onsite,14.2,16.7,2012-04-21,73000,4,55,4,9.4,5,1,No
+EMP1109,21,Male,Sales,Master,Hybrid,0.2,0.2,2026-04-18,39000,2,31,8,6.6,4,0,Yes
+EMP1110,37,Male,Customer Support,Bachelor,Onsite,13.0,14.3,2013-07-03,50000,7,33,4,9.0,5,2,No
+EMP1111,36,Female,Engineering,Master,Onsite,13.8,13.9,2012-09-14,114000,17,48,3,7.6,5,3,No
+EMP1112,30,Female,Customer Support,Master,Hybrid,5.3,6.5,2021-03-14,33500,5,29,4,7.1,3,0,No
+EMP1113,23,Male,Operations,Master,Onsite,1.8,1.8,2024-09-11,32500,12,34,6,6.2,4,1,No
+EMP1114,35,Female,Engineering,Bachelor,Onsite,5.9,11.0,2020-08-06,87500,6,45,1,9.9,5,2,No
+EMP1115,30,Male,Marketing,Diploma,Onsite,6.5,7.6,2020-01-01,32500,5,11,7,4.1,2,2,No
+EMP1116,36,Female,Engineering,Bachelor,Hybrid,4.1,9.7,2022-05-26,74000,34,28,14,5.9,4,0,No
+EMP1117,34,Male,Operations,Bachelor,Onsite,7.5,9.5,2018-12-31,50500,10,44,4,6.2,4,1,No
+EMP1118,46,Male,Operations,Bachelor,Hybrid,5.6,8.8,2020-11-24,58000,26,33,10,5.7,4,1,No
+EMP1119,32,Male,Marketing,Bachelor,Hybrid,2.8,6.4,2023-09-12,37000,1,53,4,7.4,4,2,No
+EMP1120,26,Male,Operations,Bachelor,Onsite,1.0,1.8,2025-06-30,35500,22,10,2,5.1,4,2,Yes
+EMP1121,35,Male,Engineering,Diploma,Remote,6.4,9.8,2020-02-06,55500,5,8,2,7.7,4,0,No
+EMP1122,36,Male,Engineering,Diploma,Onsite,10.1,11.0,2016-05-27,59500,18,43,4,6.1,5,1,No
+EMP1123,44,Male,Sales,Master,Hybrid,8.5,10.1,2018-01-01,56500,4,44,1,6.0,4,1,No
+EMP1124,40,Female,Engineering,Bachelor,Onsite,6.6,13.4,2019-11-25,71500,7,29,0,7.5,3,0,No
+EMP1125,37,Male,Sales,PhD,Hybrid,14.9,15.0,2011-08-10,99500,3,38,3,9.1,5,1,No
+EMP1126,45,Female,Engineering,PhD,Onsite,14.3,19.0,2012-03-15,119000,18,42,4,6.6,5,1,No
+EMP1127,25,Female,Sales,Bachelor,Remote,1.2,2.0,2025-04-18,38000,14,21,6,8.6,4,2,No
+EMP1128,29,Male,Sales,Master,Onsite,4.3,5.9,2022-03-13,48500,4,22,5,8.3,4,0,No
+EMP1129,27,Male,Customer Support,Bachelor,Hybrid,4.3,4.9,2022-03-13,26500,2,35,8,7.9,4,1,Yes
+EMP1130,31,Female,Engineering,Master,Onsite,7.9,8.6,2018-08-07,70500,26,45,10,6.6,5,1,No
+EMP1131,24,Female,Customer Support,Bachelor,Onsite,1.5,1.8,2024-12-29,25500,4,16,3,6.5,4,0,Yes
+EMP1132,39,Male,Sales,Bachelor,Onsite,12.0,14.6,2014-07-03,67000,6,29,5,8.3,5,1,No
+EMP1133,32,Female,Sales,Diploma,Hybrid,3.3,6.3,2023-03-14,40000,3,29,2,8.9,4,4,No
+EMP1134,23,Male,HR,Bachelor,Hybrid,0.9,1.0,2025-08-06,31500,12,38,5,7.3,3,0,No
+EMP1135,26,Male,Sales,PhD,Remote,3.9,4.0,2022-08-06,62000,12,32,2,6.5,4,0,No
+EMP1136,36,Female,Engineering,Master,Hybrid,10.5,12.2,2016-01-02,86000,29,24,10,6.2,4,1,No
+EMP1137,40,Male,HR,Master,Remote,13.0,15.4,2013-07-03,65500,15,49,1,7.6,5,1,No
+EMP1138,49,Female,Engineering,PhD,Onsite,3.6,7.6,2022-11-24,84500,21,24,4,7.3,4,0,No
+EMP1139,56,Male,Sales,Master,Hybrid,5.1,9.1,2021-05-26,66000,7,28,8,7.3,4,3,No
+EMP1140,37,Female,Finance,Diploma,Hybrid,3.6,10.7,2022-11-24,46000,6,10,4,6.5,4,0,No
+EMP1141,27,Male,Sales,Master,Hybrid,2.1,4.1,2024-05-25,42000,12,22,3,8.3,4,2,No
+EMP1142,21,Male,Operations,Bachelor,Remote,0.1,0.1,2026-05-25,23500,9,39,3,5.5,3,0,Yes
+EMP1143,36,Male,Engineering,Diploma,Hybrid,9.1,11.4,2017-05-26,62000,23,36,4,5.2,4,0,No
+EMP1144,28,Male,Customer Support,Bachelor,Remote,4.4,5.2,2022-02-05,28500,3,40,5,5.7,4,1,No
+EMP1145,31,Female,Operations,Master,Hybrid,7.3,7.7,2019-03-15,54000,2,40,1,6.5,4,1,No
+EMP1146,29,Male,Customer Support,Bachelor,Onsite,4.1,5.8,2022-05-26,26500,11,61,3,7.4,5,2,No
+EMP1147,33,Male,Operations,Bachelor,Hybrid,2.4,8.5,2024-02-05,37500,7,22,3,8.3,5,0,No
+EMP1148,42,Male,Engineering,Bachelor,Hybrid,11.1,16.4,2015-05-27,88000,4,9,4,7.9,4,1,Yes
+EMP1149,35,Male,Finance,Diploma,Remote,3.4,6.1,2023-02-05,42000,29,17,11,6.2,5,1,No
+EMP1150,33,Female,Engineering,Bachelor,Hybrid,10.7,10.9,2015-10-21,61500,11,22,10,7.0,4,0,No
+EMP1151,26,Male,Operations,Master,Onsite,1.1,3.1,2025-05-24,34500,3,18,7,5.4,5,1,Yes
+EMP1152,21,Female,Finance,Master,Onsite,0.3,0.3,2026-03-12,36500,4,33,9,9.1,4,0,No
+EMP1153,30,Male,Engineering,Bachelor,Onsite,8.2,8.2,2018-04-20,61000,8,50,3,8.3,5,2,No
+EMP1154,34,Female,Customer Support,Bachelor,Hybrid,8.6,10.7,2017-11-25,42500,11,54,5,7.1,5,0,No
+EMP1155,47,Male,Engineering,Bachelor,Onsite,10.3,16.6,2016-03-14,85500,6,39,6,6.5,3,1,No
+EMP1156,35,Male,Finance,Diploma,Hybrid,10.4,11.2,2016-02-07,66500,6,62,4,7.2,5,2,No
+EMP1157,41,Female,Operations,Bachelor,Hybrid,4.5,7.2,2021-12-31,44500,13,27,4,5.8,4,0,Yes
+EMP1158,30,Female,Engineering,Master,Hybrid,6.7,7.4,2019-10-19,64000,15,9,4,6.9,3,2,No
+EMP1159,25,Female,Finance,Bachelor,Onsite,3.6,3.6,2022-11-24,43500,7,47,2,6.9,5,0,No
+EMP1160,27,Male,Operations,Bachelor,Hybrid,5.9,5.9,2020-08-06,39500,33,6,8,4.7,3,0,Yes
+EMP1161,29,Male,Engineering,Bachelor,Onsite,4.4,6.4,2022-02-05,67000,17,21,2,4.7,4,1,No
+EMP1162,50,Female,Finance,Bachelor,Remote,7.1,9.5,2019-05-26,56500,12,39,6,9.4,4,2,No
+EMP1163,28,Male,Engineering,Bachelor,Onsite,5.6,5.8,2020-11-24,61500,16,31,2,6.5,4,1,No
+EMP1164,40,Female,Marketing,Master,Onsite,9.5,16.6,2016-12-31,82000,16,29,5,7.1,5,1,No
+EMP1165,27,Female,Engineering,Master,Onsite,2.4,3.8,2024-02-05,67500,12,15,3,6.2,4,2,No
+EMP1166,41,Male,Customer Support,Master,Hybrid,5.1,9.5,2021-05-26,53000,3,32,6,5.7,4,3,No
+EMP1167,37,Female,Customer Support,Master,Onsite,5.0,9.7,2021-07-01,47000,10,46,5,6.3,5,3,No
+EMP1168,33,Female,Engineering,Bachelor,Hybrid,6.8,8.2,2019-09-13,62000,16,32,3,6.3,3,2,Yes
+EMP1169,34,Male,Sales,Master,Hybrid,4.4,6.7,2022-02-05,58500,18,20,6,7.3,3,1,No
+EMP1170,29,Male,Finance,Bachelor,Hybrid,1.7,5.3,2024-10-18,47000,3,15,5,8.3,4,1,No
+EMP1171,37,Female,Operations,Diploma,Onsite,3.6,7.4,2022-11-24,44000,5,21,6,7.6,4,0,No
+EMP1172,31,Male,Sales,Diploma,Onsite,9.4,9.4,2017-02-06,47000,8,37,4,7.7,5,0,No
+EMP1173,25,Male,Engineering,Bachelor,Onsite,1.0,1.4,2025-06-30,39000,17,37,3,7.8,5,0,No
+EMP1174,24,Male,Engineering,Bachelor,Onsite,0.8,1.8,2025-09-11,40000,3,21,7,7.2,4,0,No
+EMP1175,35,Female,Customer Support,Bachelor,Hybrid,7.9,9.0,2018-08-07,33500,3,1,5,8.3,3,0,No
+EMP1176,46,Female,HR,Master,Onsite,5.9,11.7,2020-08-06,68000,13,38,4,7.1,5,0,No
+EMP1177,35,Female,Customer Support,Master,Onsite,13.6,13.6,2012-11-26,49500,2,19,2,4.9,3,1,No
+EMP1178,33,Male,HR,Bachelor,Onsite,11.1,11.1,2015-05-27,61500,3,42,7,7.0,5,0,No
+EMP1179,36,Male,Customer Support,Bachelor,Hybrid,7.9,10.2,2018-08-07,35000,14,21,5,5.4,4,0,No
+EMP1180,44,Male,Engineering,Master,Onsite,8.4,10.9,2018-02-06,85500,16,18,4,7.0,4,0,No
+EMP1181,36,Male,Engineering,Bachelor,Hybrid,7.5,11.2,2018-12-31,85000,6,34,3,6.9,4,0,No
+EMP1182,31,Female,Customer Support,Diploma,Onsite,2.3,6.9,2024-03-13,22500,10,65,5,6.7,5,2,No
+EMP1183,42,Female,Customer Support,Bachelor,Remote,6.5,9.2,2020-01-01,49500,9,42,4,8.2,5,1,No
+EMP1184,37,Male,Sales,Bachelor,Hybrid,4.5,8.5,2021-12-31,50000,7,34,1,8.4,5,2,No
+EMP1185,46,Male,Sales,Bachelor,Onsite,4.2,8.3,2022-04-19,53000,5,37,4,8.7,5,0,No
+EMP1186,35,Male,HR,Master,Onsite,9.1,10.5,2017-05-26,64500,10,7,3,4.9,3,1,No
+EMP1187,25,Female,Sales,Master,Onsite,1.1,2.2,2025-05-24,44500,3,16,7,5.6,5,0,Yes
+EMP1188,24,Female,Engineering,Master,Onsite,0.8,1.2,2025-09-11,48000,15,0,3,9.3,3,1,No
+EMP1189,46,Male,Customer Support,Bachelor,Onsite,8.8,13.3,2017-09-13,53000,8,56,8,7.8,5,0,No
+EMP1190,47,Female,Engineering,Master,Remote,8.3,10.5,2018-03-14,88000,13,53,4,7.8,5,1,No
+EMP1191,33,Male,Operations,Master,Hybrid,3.7,7.6,2022-10-19,61000,5,37,4,7.5,4,0,No
+EMP1192,31,Male,Engineering,Bachelor,Onsite,2.0,4.9,2024-06-30,56500,26,34,10,5.4,4,1,No
+EMP1193,45,Female,Engineering,Bachelor,Hybrid,5.3,9.4,2021-03-14,86500,6,10,3,5.7,3,1,No
+EMP1194,26,Male,Marketing,Bachelor,Onsite,1.9,3.0,2024-08-05,40000,5,29,2,5.8,4,2,Yes
+EMP1195,27,Male,Sales,Bachelor,Remote,5.0,5.0,2021-07-01,34500,6,57,6,7.0,5,0,No
+EMP1196,39,Female,Marketing,Bachelor,Onsite,14.0,15.6,2012-07-03,94000,11,34,6,6.4,5,1,No
+EMP1197,31,Male,Engineering,Bachelor,Hybrid,5.2,8.1,2021-04-19,59500,13,24,6,6.2,4,1,No
+EMP1198,34,Female,Customer Support,Bachelor,Hybrid,6.8,8.7,2019-09-13,45500,2,7,2,10.0,5,1,No
+EMP1199,33,Male,Operations,Bachelor,Onsite,9.2,10.0,2017-04-20,49000,10,51,2,6.2,5,1,No
+EMP1200,37,Male,Customer Support,Bachelor,Onsite,10.5,11.6,2016-01-02,49500,8,31,3,6.9,5,3,No
+EMP1201,45,Male,Engineering,Master,Onsite,5.2,9.2,2021-04-19,71500,26,7,11,6.0,3,0,No
+EMP1202,35,Male,Sales,Bachelor,Remote,4.0,9.3,2022-07-01,59000,6,19,4,8.2,4,0,No
+EMP1203,39,Male,Sales,Bachelor,Hybrid,8.3,14.6,2018-03-14,67000,11,14,4,6.6,3,1,No
+EMP1204,21,Male,Finance,Bachelor,Hybrid,0.3,0.3,2026-03-12,40000,38,30,9,6.1,4,1,No
+EMP1205,34,Female,Sales,Master,Hybrid,4.0,9.2,2022-07-01,66000,16,35,1,7.2,5,0,No
+EMP1206,28,Male,Engineering,Bachelor,Hybrid,3.0,4.0,2023-07-01,56000,4,25,6,6.0,3,0,No
+EMP1207,25,Male,Sales,Master,Hybrid,1.8,2.1,2024-09-11,31000,12,43,8,6.3,5,0,No
+EMP1208,27,Male,Engineering,Bachelor,Hybrid,2.5,4.4,2023-12-31,50500,15,33,7,6.4,4,0,No
+EMP1209,31,Male,Sales,Bachelor,Hybrid,5.7,6.7,2020-10-19,50000,6,47,2,6.9,4,0,No
+EMP1210,41,Male,Engineering,Bachelor,Onsite,10.8,12.9,2015-09-14,82000,18,27,3,7.1,4,0,No
+EMP1211,24,Female,Engineering,Bachelor,Remote,1.8,2.0,2024-09-11,48500,4,75,5,8.2,5,1,No
+EMP1212,34,Male,Marketing,Master,Onsite,4.7,11.1,2021-10-18,62500,4,24,3,7.7,4,2,No
+EMP1213,30,Female,Sales,Master,Onsite,2.5,6.0,2023-12-31,53000,6,19,1,7.2,4,0,No
+EMP1214,32,Female,Sales,Bachelor,Hybrid,9.4,9.7,2017-02-06,64500,5,18,3,7.6,5,1,No
+EMP1215,42,Male,Finance,PhD,Onsite,8.8,15.1,2017-09-13,79500,12,29,6,4.5,4,1,No
+EMP1216,38,Male,Operations,Bachelor,Onsite,3.7,6.4,2022-10-19,43000,10,8,8,7.2,4,2,Yes
+EMP1217,44,Male,Sales,Bachelor,Onsite,6.1,10.1,2020-05-26,54500,5,36,7,7.4,5,1,No
+EMP1218,33,Female,Finance,Bachelor,Hybrid,10.1,10.5,2016-05-27,57000,16,5,2,5.5,3,0,No
+EMP1219,29,Male,Customer Support,Diploma,Hybrid,6.4,6.9,2020-02-06,30500,11,34,7,6.8,5,1,No
+EMP1220,32,Female,Finance,Master,Onsite,9.9,10.0,2016-08-07,82500,2,13,5,8.3,4,1,No
+EMP1221,36,Female,Customer Support,Bachelor,Onsite,10.2,12.7,2016-04-20,52000,2,27,7,8.4,4,0,No
+EMP1222,35,Female,Operations,Bachelor,Hybrid,7.5,9.0,2018-12-31,45500,7,40,4,7.6,5,1,No
+EMP1223,26,Male,Engineering,Bachelor,Remote,2.7,3.4,2023-10-18,53000,3,64,5,8.0,4,0,No
+EMP1224,35,Female,Sales,Diploma,Onsite,5.0,8.0,2021-07-01,48500,14,17,2,7.2,4,1,No
+EMP1225,36,Male,Marketing,Diploma,Remote,10.8,13.4,2015-09-14,53000,4,30,5,7.2,4,0,No
+EMP1226,53,Male,Customer Support,Master,Remote,10.0,12.4,2016-07-02,48000,11,22,4,7.4,5,2,No
+EMP1227,48,Male,HR,Diploma,Onsite,4.9,6.8,2021-08-06,34000,12,20,6,5.4,5,0,Yes
+EMP1228,28,Female,Engineering,Bachelor,Hybrid,6.4,6.4,2020-02-06,64000,2,22,5,8.9,4,1,No
+EMP1229,32,Female,Finance,Bachelor,Hybrid,5.4,7.8,2021-02-05,55000,5,44,6,5.6,4,0,No
+EMP1230,23,Female,Engineering,Bachelor,Hybrid,0.5,0.9,2025-12-30,35000,9,25,4,7.6,4,0,No
+EMP1231,30,Male,Operations,Bachelor,Onsite,4.2,5.2,2022-04-19,30500,13,63,1,5.9,4,0,No
+EMP1232,36,Female,HR,Master,Hybrid,13.4,13.9,2013-02-07,77500,14,38,3,8.2,5,2,No
+EMP1233,43,Male,Operations,Master,Hybrid,14.0,15.6,2012-07-03,66500,43,18,6,4.0,4,0,Yes
+EMP1234,29,Male,Customer Support,Bachelor,Hybrid,4.7,5.2,2021-10-18,32500,22,27,6,5.8,3,0,No
+EMP1235,29,Female,Marketing,Master,Remote,7.7,7.7,2018-10-20,64000,7,21,1,7.6,4,2,No
+EMP1236,21,Male,Marketing,Bachelor,Hybrid,0.5,0.5,2025-12-30,25000,7,43,3,7.1,4,1,No
+EMP1237,33,Male,Operations,Bachelor,Hybrid,10.3,10.7,2016-03-14,50000,29,9,9,4.4,4,1,No
+EMP1238,26,Female,Operations,Master,Remote,4.4,4.4,2022-02-05,40000,11,13,9,7.5,4,0,No
+EMP1239,30,Male,Customer Support,Master,Onsite,4.5,5.3,2021-12-31,37500,5,24,3,4.6,3,0,No
+EMP1240,27,Male,Engineering,Master,Onsite,4.8,4.9,2021-09-12,70500,21,42,1,5.3,4,1,No
+EMP1241,33,Male,Finance,Bachelor,Onsite,7.9,9.0,2018-08-07,50500,9,49,1,4.8,4,1,No
+EMP1242,21,Male,Engineering,Bachelor,Remote,0.4,0.4,2026-02-04,40500,3,51,6,8.3,5,1,No
+EMP1243,23,Female,Customer Support,Bachelor,Onsite,0.7,0.9,2025-10-18,26000,6,39,4,6.8,4,0,No
+EMP1244,50,Female,Marketing,Bachelor,Hybrid,11.8,13.7,2014-09-14,62000,2,31,6,8.2,4,1,Yes
+EMP1245,24,Male,Sales,Master,Onsite,2.9,2.9,2023-08-07,42000,0,43,5,8.7,5,0,No
+EMP1246,26,Male,Engineering,Diploma,Onsite,2.2,2.9,2024-04-18,41500,34,16,9,4.3,2,0,Yes
+EMP1247,48,Male,Sales,Bachelor,Hybrid,14.8,18.6,2011-09-15,83500,8,6,3,8.3,5,1,No
+EMP1248,56,Female,Operations,Bachelor,Onsite,7.5,9.6,2018-12-31,51000,9,38,4,6.6,4,1,No
+EMP1249,25,Female,Engineering,Bachelor,Remote,1.4,2.7,2025-02-04,48500,7,18,3,7.2,5,2,No
+EMP1250,31,Female,Engineering,Bachelor,Onsite,2.9,6.5,2023-08-07,52000,11,31,3,7.9,4,0,No
+EMP1251,37,Male,Customer Support,Bachelor,Remote,12.4,13.8,2014-02-07,54000,5,34,6,9.8,4,0,No
+EMP1252,47,Male,Operations,Bachelor,Onsite,9.7,16.7,2016-10-20,74000,5,35,5,6.8,4,2,No
+EMP1253,27,Male,Engineering,Bachelor,Remote,2.7,3.7,2023-10-18,50000,7,45,0,8.2,5,1,No
+EMP1254,32,Female,Sales,Bachelor,Hybrid,7.6,9.6,2018-11-25,46500,19,44,6,6.5,5,1,No
+EMP1255,40,Male,Customer Support,Bachelor,Onsite,7.0,12.6,2019-07-02,45000,14,35,3,6.5,4,0,No
+EMP1256,37,Female,Operations,Master,Onsite,8.4,14.0,2018-02-06,68000,7,26,3,7.3,4,0,No
+EMP1257,31,Male,Marketing,Bachelor,Onsite,8.9,9.0,2017-08-08,45000,25,34,4,5.0,3,2,Yes
+EMP1258,33,Male,Sales,Bachelor,Hybrid,8.8,10.8,2017-09-13,56500,7,24,5,3.3,4,0,No
+EMP1259,24,Male,Sales,Bachelor,Hybrid,2.4,2.4,2024-02-05,30500,4,29,2,8.6,4,0,No
+EMP1260,32,Male,Engineering,PhD,Onsite,7.3,9.3,2019-03-15,98500,14,69,5,6.3,4,0,No
+EMP1261,32,Male,Operations,Master,Onsite,10.9,10.9,2015-08-09,59500,30,35,5,5.0,4,2,No
+EMP1262,36,Male,Engineering,Bachelor,Hybrid,5.9,11.1,2020-08-06,60500,26,38,5,5.7,4,0,Yes
+EMP1263,30,Female,Engineering,Bachelor,Hybrid,3.7,5.4,2022-10-19,57000,6,22,5,6.4,5,4,No
+EMP1264,38,Male,Operations,Diploma,Hybrid,4.1,11.1,2022-05-26,43000,4,46,4,7.4,5,0,No
+EMP1265,42,Male,Customer Support,Master,Hybrid,9.6,12.3,2016-11-25,55000,5,43,5,7.3,5,2,No
+EMP1266,35,Female,Operations,Bachelor,Hybrid,9.7,11.5,2016-10-20,49500,16,43,6,5.7,5,1,No
+EMP1267,37,Female,HR,Bachelor,Remote,11.7,13.6,2014-10-21,54500,13,35,3,7.1,5,0,No
+EMP1268,34,Male,HR,PhD,Onsite,6.1,7.9,2020-05-26,57000,16,46,5,6.2,5,0,No
+EMP1269,34,Female,Sales,Master,Onsite,2.7,8.3,2023-10-18,56000,8,50,7,7.8,4,1,No
+EMP1270,29,Female,Sales,Diploma,Onsite,5.6,6.0,2020-11-24,39000,9,36,6,4.9,4,0,No
+EMP1271,36,Female,Finance,Diploma,Hybrid,15.0,15.0,2011-07-04,66500,8,30,5,6.4,4,2,No
+EMP1272,33,Female,Sales,Diploma,Onsite,5.2,9.8,2021-04-19,46500,15,45,10,6.9,5,0,No
+EMP1273,50,Male,Finance,Bachelor,Remote,5.2,8.8,2021-04-19,55500,13,19,6,6.3,3,0,No
+EMP1274,46,Female,Customer Support,Diploma,Hybrid,6.4,12.0,2020-02-06,36000,4,22,7,6.1,4,2,No
+EMP1275,37,Male,Customer Support,Master,Hybrid,8.1,10.2,2018-05-27,63500,12,31,5,6.3,4,3,No
+EMP1276,28,Female,Engineering,Master,Hybrid,2.8,5.3,2023-09-12,57000,21,8,9,6.1,4,0,Yes
+EMP1277,26,Female,Sales,Bachelor,Onsite,2.4,3.8,2024-02-05,37000,15,44,5,5.8,4,1,Yes
+EMP1278,43,Male,Engineering,Bachelor,Hybrid,10.7,13.2,2015-10-21,120500,13,19,1,7.7,5,0,No
+EMP1279,36,Male,Sales,Bachelor,Onsite,7.1,11.8,2019-05-26,65000,9,25,6,5.7,4,0,Yes
+EMP1280,38,Female,Sales,Diploma,Hybrid,7.8,12.2,2018-09-13,45000,7,29,4,7.9,5,1,No
+EMP1281,21,Female,Engineering,Master,Remote,0.1,0.1,2026-05-25,46500,60,33,3,8.4,4,1,Yes
+EMP1282,41,Male,Operations,Bachelor,Hybrid,14.0,17.5,2012-07-03,59500,33,27,6,3.3,3,0,Yes
+EMP1283,37,Female,HR,Bachelor,Remote,7.9,11.7,2018-08-07,62000,8,31,5,5.7,5,1,No
+EMP1284,26,Female,Customer Support,Bachelor,Onsite,2.3,3.4,2024-03-13,27000,4,31,4,7.6,4,0,No
+EMP1285,30,Male,Engineering,Diploma,Hybrid,2.4,4.4,2024-02-05,41500,14,26,4,8.2,4,3,No
+EMP1286,36,Male,Engineering,Bachelor,Hybrid,10.6,12.2,2015-11-26,94000,18,21,3,4.8,4,3,No
+EMP1287,34,Male,Sales,Master,Hybrid,11.6,11.9,2014-11-26,76000,15,47,2,7.9,5,2,No
+EMP1288,32,Female,Engineering,Master,Onsite,2.6,4.6,2023-11-24,67000,4,3,2,9.0,3,0,No
+EMP1289,33,Male,Engineering,Bachelor,Onsite,3.8,8.3,2022-09-12,68000,28,29,8,4.6,4,0,Yes
+EMP1290,32,Female,Customer Support,Master,Hybrid,3.5,5.6,2022-12-30,35000,12,25,9,8.2,4,1,No
+EMP1291,35,Male,Engineering,Bachelor,Onsite,9.5,12.3,2016-12-31,84000,27,38,10,5.7,4,1,No
+EMP1292,45,Female,Engineering,Master,Hybrid,14.1,18.9,2012-05-28,133500,3,12,4,9.2,4,3,No
+EMP1293,21,Male,Finance,Bachelor,Hybrid,0.3,0.3,2026-03-12,33500,16,25,3,5.4,4,1,No
+EMP1294,32,Male,HR,Bachelor,Remote,5.2,7.0,2021-04-19,54500,3,31,4,8.8,5,2,No
+EMP1295,35,Female,Finance,Master,Onsite,11.4,12.2,2015-02-07,87500,6,47,2,8.4,5,1,No
+EMP1296,36,Male,Sales,Bachelor,Remote,11.9,13.7,2014-08-08,68500,13,37,6,9.1,4,3,No
+EMP1297,31,Male,Operations,Diploma,Onsite,4.0,6.8,2022-07-01,36000,4,15,8,8.2,3,0,No
+EMP1298,21,Female,Engineering,Bachelor,Hybrid,0.2,0.2,2026-04-18,37500,7,25,4,6.9,4,1,No
+EMP1299,36,Female,Sales,Bachelor,Hybrid,7.3,12.1,2019-03-15,53500,2,44,5,10.0,4,1,No
+EMP1300,47,Female,Marketing,Bachelor,Onsite,12.3,16.0,2014-03-15,69000,12,15,5,8.2,4,0,No
+EMP1301,22,Male,Customer Support,Bachelor,Onsite,0.8,0.8,2025-09-11,23000,4,31,6,7.0,5,1,No
+EMP1302,40,Female,Sales,Master,Onsite,11.0,14.1,2015-07-03,74500,8,32,2,6.0,4,0,No
+EMP1303,32,Female,Finance,Bachelor,Hybrid,9.5,9.7,2016-12-31,63500,10,27,4,5.4,4,0,No
+EMP1304,34,Male,Engineering,Bachelor,Hybrid,5.5,10.0,2020-12-30,70500,14,70,2,5.4,4,3,No
+EMP1305,26,Male,Engineering,Bachelor,Onsite,2.4,3.7,2024-02-05,53500,13,26,1,5.3,3,0,No
+EMP1306,31,Female,Engineering,Master,Onsite,2.3,7.9,2024-03-13,78500,13,38,5,8.3,5,0,No
+EMP1307,44,Male,Operations,Bachelor,Hybrid,13.4,19.9,2013-02-07,73000,3,21,7,8.3,4,1,No
+EMP1308,38,Female,Sales,Bachelor,Onsite,10.0,13.1,2016-07-02,55500,6,39,1,6.2,5,0,No
+EMP1309,47,Female,Operations,Bachelor,Hybrid,6.6,9.8,2019-11-25,59500,13,44,3,6.7,4,0,No
+EMP1310,43,Female,Engineering,Master,Remote,3.8,9.0,2022-09-12,75500,12,24,5,7.1,5,1,No
+EMP1311,37,Male,Customer Support,Master,Hybrid,11.7,14.6,2014-10-21,56500,7,31,8,8.1,4,1,No
+EMP1312,47,Male,Operations,Bachelor,Remote,12.0,17.7,2014-07-03,64000,6,19,5,6.6,4,2,No
+EMP1313,37,Male,Engineering,Master,Hybrid,11.0,13.2,2015-07-03,88000,13,16,3,7.7,4,1,No
+EMP1314,40,Male,Engineering,Bachelor,Hybrid,5.4,10.9,2021-02-05,88000,15,47,6,7.5,5,1,Yes
+EMP1315,32,Female,Engineering,Diploma,Onsite,10.2,10.2,2016-04-20,71000,8,24,2,6.1,4,2,No
+EMP1316,34,Female,Operations,Bachelor,Onsite,10.4,11.7,2016-02-07,55500,21,0,2,7.6,3,2,No
+EMP1317,29,Male,Engineering,Diploma,Hybrid,5.8,6.7,2020-09-12,49500,29,57,8,5.2,4,0,Yes
+EMP1318,41,Male,Finance,Bachelor,Onsite,10.8,14.8,2015-09-14,82500,8,21,4,6.1,5,2,No
+EMP1319,25,Female,Sales,Bachelor,Remote,3.7,3.7,2022-10-19,40000,4,29,6,8.3,5,0,Yes
+EMP1320,40,Male,Operations,Bachelor,Hybrid,14.1,16.2,2012-05-28,61500,4,55,1,7.6,4,2,No
+EMP1321,33,Male,HR,Bachelor,Remote,8.1,9.3,2018-05-27,51500,6,30,5,7.8,4,0,No
+EMP1322,43,Male,HR,Bachelor,Onsite,8.0,14.9,2018-07-02,60000,7,30,5,5.6,5,0,Yes
+EMP1323,40,Female,Customer Support,Master,Hybrid,7.4,11.8,2019-02-06,52000,3,15,2,8.3,4,1,No
+EMP1324,48,Male,Engineering,Master,Hybrid,12.8,17.0,2013-09-14,110500,8,9,5,10.0,5,1,No
+EMP1325,39,Female,Operations,Bachelor,Onsite,10.7,13.5,2015-10-21,61000,21,30,3,4.5,4,0,No
+EMP1326,22,Male,Engineering,Bachelor,Hybrid,0.3,0.3,2026-03-12,34500,1,37,9,7.6,3,1,No
+EMP1327,33,Female,HR,Bachelor,Hybrid,3.8,7.9,2022-09-12,50000,8,36,4,6.2,4,1,No
+EMP1328,25,Male,Customer Support,Bachelor,Remote,3.7,3.7,2022-10-19,25500,5,25,6,9.9,4,0,No
+EMP1329,30,Male,Marketing,Bachelor,Hybrid,8.2,8.2,2018-04-20,46000,7,32,4,8.4,5,1,Yes
+EMP1330,45,Male,Marketing,Bachelor,Onsite,14.4,18.0,2012-02-08,70000,21,6,4,6.4,4,1,No
+EMP1331,39,Male,Engineering,Master,Hybrid,8.1,12.1,2018-05-27,78000,10,38,7,6.0,5,1,No
+EMP1332,29,Male,Sales,Bachelor,Hybrid,6.6,6.7,2019-11-25,54000,6,34,4,6.1,4,1,No
+EMP1333,26,Male,Sales,Bachelor,Onsite,4.3,4.3,2022-03-13,36500,12,60,4,6.9,5,0,Yes
+EMP1334,34,Male,Finance,Bachelor,Onsite,5.9,10.1,2020-08-06,57500,9,32,6,5.2,4,0,No
+EMP1335,25,Male,HR,Master,Onsite,1.3,2.7,2025-03-13,44500,8,19,6,5.1,4,0,No
+EMP1336,29,Female,Sales,Diploma,Onsite,8.0,8.0,2018-07-02,40500,10,31,4,6.3,5,0,Yes
+EMP1337,36,Male,Sales,Master,Hybrid,3.4,10.5,2023-02-05,65500,17,27,4,6.8,5,0,No
+EMP1338,43,Female,Engineering,Bachelor,Onsite,10.2,15.7,2016-04-20,79000,20,38,7,6.7,4,1,No
+EMP1339,39,Female,Sales,Bachelor,Hybrid,10.8,13.3,2015-09-14,72500,6,32,3,7.1,4,0,No
+EMP1340,21,Male,Engineering,Bachelor,Onsite,0.4,0.4,2026-02-04,42000,29,14,4,6.0,4,2,Yes
+EMP1341,36,Female,Customer Support,Diploma,Hybrid,6.1,9.3,2020-05-26,36500,5,9,3,6.0,4,0,Yes
+EMP1342,35,Female,Marketing,Master,Onsite,10.9,12.6,2015-08-09,74500,8,36,4,7.8,4,1,No
+EMP1343,37,Female,Engineering,Bachelor,Remote,5.6,8.8,2020-11-24,66500,13,51,4,7.4,4,3,No
+EMP1344,46,Male,Marketing,Master,Onsite,12.9,17.1,2013-08-09,78000,6,33,3,7.9,5,3,No
+EMP1345,21,Male,Operations,Bachelor,Hybrid,0.2,0.2,2026-04-18,23500,27,43,6,6.5,3,1,Yes
+EMP1346,30,Male,Engineering,Master,Onsite,6.8,7.8,2019-09-13,84500,8,46,8,6.7,3,0,No
+EMP1347,38,Male,Engineering,Master,Onsite,12.4,14.8,2014-02-07,109000,10,36,8,6.8,4,0,No
+EMP1348,22,Female,Engineering,Bachelor,Hybrid,0.4,0.4,2026-02-04,34500,22,21,4,3.9,3,0,Yes
+EMP1349,45,Female,Engineering,Bachelor,Hybrid,5.9,8.5,2020-08-06,65500,7,35,4,5.1,3,2,No
+EMP1350,37,Male,Operations,Master,Remote,12.3,14.5,2014-03-15,65500,4,49,1,7.6,5,1,No
+EMP1351,40,Female,Customer Support,Bachelor,Onsite,4.0,7.1,2022-07-01,30500,8,39,4,6.2,4,2,No
+EMP1352,30,Male,Engineering,Master,Onsite,3.2,4.6,2023-04-19,61000,5,42,2,5.8,4,0,No
+EMP1353,40,Female,Operations,Bachelor,Hybrid,8.5,15.6,2018-01-01,58500,4,26,0,6.5,5,3,No
+EMP1354,42,Male,Engineering,Bachelor,Hybrid,14.2,16.2,2012-04-21,81500,1,29,7,9.8,5,0,No
+EMP1355,36,Female,Finance,Bachelor,Onsite,9.7,11.0,2016-10-20,54500,1,30,7,8.2,5,1,No
+EMP1356,36,Female,Operations,Master,Hybrid,7.7,11.7,2018-10-20,50000,2,31,4,6.1,3,2,No
+EMP1357,36,Male,Sales,PhD,Hybrid,14.7,14.7,2011-10-21,90000,22,48,2,6.3,4,3,No
+EMP1358,28,Male,Engineering,Diploma,Hybrid,4.0,4.6,2022-07-01,43500,2,0,6,7.8,4,1,No
+EMP1359,33,Female,Finance,Master,Onsite,6.6,9.3,2019-11-25,62000,3,32,5,6.5,5,2,No
+EMP1360,33,Male,Customer Support,Master,Onsite,6.4,9.8,2020-02-06,50000,7,31,2,5.8,3,2,No
+EMP1361,37,Male,Engineering,Diploma,Onsite,6.7,12.7,2019-10-19,67000,17,13,8,5.9,4,0,Yes
+EMP1362,41,Female,Engineering,Bachelor,Hybrid,6.9,9.4,2019-08-08,73000,18,41,6,7.9,4,2,No
+EMP1363,26,Female,Engineering,Master,Onsite,3.8,3.9,2022-09-12,56000,6,22,5,8.2,4,0,No
+EMP1364,33,Male,Finance,Bachelor,Hybrid,2.8,9.0,2023-09-12,54000,8,27,3,6.3,4,2,No
+EMP1365,45,Male,Finance,Diploma,Hybrid,11.2,13.7,2015-04-21,63000,7,58,6,7.8,5,1,No
+EMP1366,28,Male,Operations,Master,Hybrid,2.5,3.7,2023-12-31,33500,11,46,3,6.5,3,1,No
+EMP1367,28,Female,Operations,Bachelor,Onsite,3.6,4.1,2022-11-24,37000,12,40,1,5.0,3,0,No
+EMP1368,36,Male,Customer Support,Master,Onsite,4.8,9.3,2021-09-12,40000,10,37,6,6.0,3,2,No
+EMP1369,40,Male,Operations,Master,Hybrid,9.6,12.3,2016-11-25,69500,7,30,7,6.1,4,3,No
+EMP1370,34,Male,Engineering,Master,Hybrid,10.2,11.5,2016-04-20,83000,8,60,5,8.9,5,0,No
+EMP1371,44,Female,Finance,Bachelor,Remote,7.3,14.3,2019-03-15,85000,29,43,5,8.1,5,2,No
+EMP1372,40,Male,Sales,Bachelor,Onsite,5.0,7.8,2021-07-01,44500,5,22,2,6.3,3,0,No
+EMP1373,40,Female,Sales,Bachelor,Remote,5.7,10.9,2020-10-19,54500,8,12,3,6.6,4,0,No
+EMP1374,38,Female,Customer Support,Bachelor,Onsite,12.8,13.9,2013-09-14,50500,7,40,5,7.9,5,1,No
+EMP1375,51,Female,Marketing,Master,Onsite,6.2,7.9,2020-04-19,64000,8,31,7,8.2,4,0,Yes
+EMP1376,32,Female,Customer Support,Bachelor,Onsite,9.0,9.7,2017-07-02,49000,15,12,1,4.9,3,1,No
+EMP1377,21,Female,Sales,Bachelor,Hybrid,0.2,0.2,2026-04-18,30000,6,38,4,6.6,4,0,Yes
+EMP1378,46,Female,Finance,Diploma,Onsite,5.3,12.2,2021-03-14,73000,3,28,4,7.3,4,1,No
+EMP1379,31,Male,HR,Bachelor,Onsite,7.8,8.5,2018-09-13,46000,5,39,3,5.9,5,0,No
+EMP1380,35,Female,Engineering,Bachelor,Hybrid,8.0,9.6,2018-07-02,78500,9,38,6,7.9,5,1,No
+EMP1381,44,Male,Engineering,Bachelor,Hybrid,3.4,7.5,2023-02-05,55000,12,23,3,6.1,4,0,No
+EMP1382,22,Male,Finance,Master,Onsite,1.0,1.0,2025-06-30,42500,4,41,1,6.2,4,1,No
+EMP1383,25,Female,Engineering,Diploma,Onsite,1.3,2.7,2025-03-13,29000,6,25,5,6.3,3,0,Yes
+EMP1384,22,Female,Customer Support,Master,Hybrid,0.5,0.5,2025-12-30,22000,9,26,3,4.8,4,2,No
+EMP1385,28,Female,Engineering,Master,Onsite,3.6,4.7,2022-11-24,63500,13,25,2,4.3,3,0,Yes
+EMP1386,37,Male,Engineering,Bachelor,Onsite,8.9,12.4,2017-08-08,67000,20,48,4,7.1,5,0,No
+EMP1387,38,Male,Operations,Master,Hybrid,12.4,14.8,2014-02-07,72500,7,28,8,6.7,5,0,No
+EMP1388,36,Male,Engineering,Bachelor,Onsite,3.1,9.1,2023-05-25,75000,16,51,7,8.9,4,0,No
+EMP1389,23,Male,Customer Support,Bachelor,Hybrid,1.9,1.9,2024-08-05,23500,7,57,5,8.8,5,1,No
+EMP1390,21,Male,Operations,Bachelor,Onsite,0.4,0.4,2026-02-04,23500,7,22,6,5.7,4,0,Yes
+EMP1391,34,Male,Engineering,Bachelor,Onsite,12.5,12.5,2014-01-02,74500,10,0,3,9.5,4,1,No
+EMP1392,30,Male,Marketing,Master,Onsite,7.7,7.8,2018-10-20,49500,8,47,6,7.6,4,0,No
+EMP1393,37,Female,Marketing,Master,Onsite,14.1,14.6,2012-05-28,75000,2,27,3,6.8,5,1,No
+EMP1394,39,Male,Operations,Master,Onsite,10.2,12.2,2016-04-20,62500,4,20,3,4.3,4,0,Yes
+EMP1395,35,Female,Operations,Bachelor,Onsite,6.8,9.8,2019-09-13,46500,17,24,4,6.7,4,0,No
+EMP1396,40,Female,Operations,Bachelor,Remote,8.3,12.4,2018-03-14,66500,8,26,3,7.6,4,1,No
+EMP1397,36,Male,Finance,PhD,Hybrid,10.9,11.8,2015-08-09,83500,9,50,6,8.0,5,1,No
+EMP1398,38,Male,Sales,Bachelor,Onsite,8.1,14.7,2018-05-27,82000,12,34,7,6.7,4,1,No
+EMP1399,29,Male,Marketing,Diploma,Hybrid,6.3,6.7,2020-03-13,34000,7,50,1,5.5,4,2,No
+EMP1400,33,Female,Customer Support,Bachelor,Hybrid,3.3,6.9,2023-03-14,35000,11,39,11,6.1,5,0,No
+EMP1401,35,Male,Finance,Bachelor,Hybrid,12.1,12.6,2014-05-28,241074,8,28,0,8.3,4,1,No
+EMP1402,40,Male,Marketing,Bachelor,Onsite,5.5,8.9,2020-12-30,58500,8,27,4,6.4,4,0,No
+EMP1403,31,Female,Sales,Diploma,Onsite,9.6,9.6,2016-11-25,45000,16,40,7,5.6,4,1,No
+EMP1404,38,Female,Operations,Bachelor,Onsite,4.9,9.7,2021-08-06,51000,9,43,4,4.9,4,0,No
+EMP1405,32,Male,Customer Support,Bachelor,Onsite,3.3,7.0,2023-03-14,36500,12,46,4,6.2,5,1,No
+EMP1406,33,Male,Engineering,Bachelor,Onsite,10.2,10.9,2016-04-20,68500,3,28,2,6.1,3,1,No
+EMP1407,40,Male,Engineering,Diploma,Remote,12.8,16.9,2013-09-14,85500,12,34,4,8.6,3,1,No
+EMP1408,21,Male,Finance,Bachelor,Remote,0.4,0.4,2026-02-04,42000,19,40,3,5.5,4,1,Yes
+EMP1409,24,Male,HR,Master,Onsite,2.9,2.9,2023-08-07,41000,30,27,5,4.6,3,0,Yes
+EMP1410,23,Female,Finance,Bachelor,Hybrid,0.8,0.9,2025-09-11,37500,2,16,4,9.6,3,0,No
+EMP1411,21,Female,Engineering,Master,Onsite,0.4,0.4,2026-02-04,47000,8,21,2,6.2,3,0,No
+EMP1412,29,Male,Sales,Master,Hybrid,3.9,5.5,2022-08-06,43000,3,29,1,6.8,5,1,Yes
+EMP1413,40,Female,Finance,Bachelor,Hybrid,9.4,14.8,2017-02-06,81000,7,41,11,8.3,5,1,Yes
+EMP1414,32,Male,Finance,Master,Onsite,6.1,9.0,2020-05-26,60000,13,50,2,4.5,4,0,No
+EMP1415,35,Female,Marketing,Master,Hybrid,2.9,6.2,2023-08-07,47500,17,13,1,7.7,5,0,No
+EMP1416,42,Female,Operations,Bachelor,Remote,9.9,13.1,2016-08-07,72500,24,24,4,7.6,5,0,No
+EMP1417,44,Female,Marketing,Diploma,Hybrid,12.0,16.3,2014-07-03,58000,2,27,3,8.2,5,0,No
+EMP1418,33,Female,Operations,Diploma,Hybrid,4.1,6.8,2022-05-26,32000,11,43,4,2.8,3,2,Yes
+EMP1419,44,Male,Marketing,PhD,Hybrid,14.2,19.4,2012-04-21,121500,5,25,6,8.2,4,0,No
+EMP1420,35,Male,Finance,Master,Onsite,8.7,11.8,2017-10-20,69500,6,26,2,5.7,4,0,No
+EMP1421,28,Male,Marketing,Master,Onsite,2.4,4.3,2024-02-05,42500,5,12,7,7.9,4,0,Yes
+EMP1422,30,Male,Engineering,Master,Hybrid,6.5,7.6,2020-01-01,83000,3,39,2,9.1,5,1,No
+EMP1423,23,Female,Engineering,Diploma,Onsite,0.7,0.9,2025-10-18,33500,24,30,4,5.6,3,2,Yes
+EMP1424,27,Male,Finance,Master,Hybrid,1.5,3.9,2024-12-29,42000,4,23,3,5.8,4,0,No
+EMP1425,31,Female,Customer Support,Bachelor,Onsite,7.5,8.0,2018-12-31,39000,5,28,3,8.3,5,0,No
+EMP1426,40,Male,Marketing,Master,Onsite,4.3,10.0,2022-03-13,59000,19,48,4,5.7,5,0,No
+EMP1427,47,Male,Engineering,Diploma,Onsite,4.3,9.9,2022-03-13,71500,2,18,5,9.4,4,1,No
+EMP1428,24,Male,Finance,Bachelor,Remote,2.4,2.4,2024-02-05,36500,10,20,7,7.1,4,0,Yes
+EMP1429,37,Female,Engineering,Master,Onsite,3.7,8.4,2022-10-19,84500,21,50,8,6.9,4,0,No
+EMP1430,26,Female,Operations,Master,Onsite,4.2,4.2,2022-04-19,50000,26,33,3,4.9,4,1,No
+EMP1431,38,Male,Operations,Bachelor,Onsite,12.6,13.9,2013-11-26,52000,14,41,5,7.8,4,2,No
+EMP1432,33,Male,Finance,Bachelor,Hybrid,3.8,8.9,2022-09-12,57500,12,38,4,7.5,4,0,No
+EMP1433,21,Female,Finance,Bachelor,Remote,0.3,0.3,2026-03-12,34500,15,32,3,8.0,4,0,No
+EMP1434,41,Male,Sales,PhD,Onsite,4.2,10.7,2022-04-19,71500,7,27,4,7.3,4,0,No
+EMP1435,29,Female,Sales,Bachelor,Remote,5.6,6.3,2020-11-24,48000,4,44,3,7.4,4,1,No
+EMP1436,30,Male,Customer Support,Bachelor,Onsite,2.3,5.9,2024-03-13,31500,20,48,3,6.1,3,0,Yes
+EMP1437,26,Male,Operations,Bachelor,Hybrid,4.8,4.8,2021-09-12,35500,16,47,3,7.8,5,0,No
+EMP1438,29,Male,Finance,Bachelor,Onsite,2.9,5.4,2023-08-07,48500,8,15,7,7.7,4,1,No
+EMP1439,37,Male,Sales,Bachelor,Hybrid,11.2,12.3,2015-04-21,63500,2,50,4,7.8,5,2,No
+EMP1440,33,Male,Engineering,Bachelor,Hybrid,3.6,5.3,2022-11-24,55500,1,27,5,5.6,3,1,No
+EMP1441,36,Male,Engineering,Master,Hybrid,5.5,11.5,2020-12-30,80500,14,21,5,8.0,5,1,No
+EMP1442,37,Female,Engineering,Master,Onsite,8.4,11.7,2018-02-06,81500,1,30,5,6.1,4,0,No
+EMP1443,44,Male,Sales,Master,Hybrid,9.9,12.9,2016-08-07,73500,7,44,5,7.6,4,0,No
+EMP1444,31,Male,Customer Support,Bachelor,Remote,10.0,10.0,2016-07-02,40500,4,40,5,7.2,4,1,Yes
+EMP1445,23,Male,HR,Bachelor,Hybrid,0.4,0.8,2026-02-04,27000,5,28,5,5.3,4,0,No
+EMP1446,42,Male,Engineering,Master,Hybrid,3.0,7.2,2023-07-01,72500,25,44,2,6.6,3,1,No
+EMP1447,32,Female,Engineering,Master,Hybrid,5.3,9.1,2021-03-14,62000,6,34,5,9.7,4,0,No
+EMP1448,42,Male,Sales,Bachelor,Onsite,7.4,13.1,2019-02-06,59500,8,24,6,6.4,4,0,No
+EMP1449,37,Female,Operations,Master,Remote,13.6,14.8,2012-11-26,66500,6,22,4,8.5,4,3,No
+EMP1450,33,Male,Sales,Master,Onsite,11.2,11.2,2015-04-21,62000,9,38,4,9.4,5,1,No
+EMP1451,37,Female,Operations,Master,Hybrid,13.6,14.1,2012-11-26,81500,12,31,3,8.3,4,2,No
+EMP1452,49,Male,Operations,Master,Onsite,4.7,10.0,2021-10-18,56000,11,13,7,5.8,4,0,No
+EMP1453,50,Female,Engineering,Bachelor,Onsite,7.9,9.6,2018-08-07,70500,21,44,4,6.3,5,1,No
+EMP1454,35,Male,Marketing,Bachelor,Hybrid,11.2,12.8,2015-04-21,58000,2,25,4,8.1,5,1,No
+EMP1455,35,Male,Customer Support,Bachelor,Hybrid,6.3,8.9,2020-03-13,38500,1,54,5,8.9,5,2,No
+EMP1456,42,Female,Sales,Diploma,Remote,11.0,16.3,2015-07-03,54500,3,12,6,9.0,4,1,No
+EMP1457,28,Female,Engineering,Master,Remote,2.7,5.3,2023-10-18,61000,12,29,6,4.1,4,0,No
+EMP1458,36,Female,Customer Support,Bachelor,Onsite,6.9,9.1,2019-08-08,34500,10,22,5,5.3,5,0,No
+EMP1459,34,Male,Customer Support,Bachelor,Onsite,11.5,11.9,2015-01-01,43000,0,18,4,7.0,4,0,No
+EMP1460,36,Female,Finance,Master,Onsite,6.0,7.7,2020-07-01,46500,10,25,4,5.3,4,1,No
+EMP1461,28,Female,Finance,Master,Hybrid,6.8,6.8,2019-09-13,53000,6,57,8,3.1,5,0,No
+EMP1462,22,Female,Engineering,Master,Hybrid,0.4,0.4,2026-02-04,52000,29,34,3,4.8,4,0,Yes
+EMP1463,21,Male,Operations,Bachelor,Remote,0.1,0.1,2026-05-25,28000,14,21,5,6.4,3,2,Yes
+EMP1464,26,Female,HR,Master,Hybrid,2.0,3.2,2024-06-30,46500,19,6,5,5.6,3,0,No
+EMP1465,31,Female,Engineering,Bachelor,Onsite,3.4,8.1,2023-02-05,75500,24,8,5,4.9,4,0,No
+EMP1466,32,Female,Marketing,Bachelor,Hybrid,6.7,8.1,2019-10-19,53000,6,24,3,7.3,4,0,No
+EMP1467,49,Male,Customer Support,Diploma,Hybrid,4.4,9.2,2022-02-05,31500,13,23,3,6.7,5,1,Yes
+EMP1468,42,Male,Operations,Bachelor,Hybrid,10.5,17.0,2016-01-02,57500,8,29,6,6.6,4,4,No
+EMP1469,27,Female,Engineering,Master,Onsite,5.4,5.4,2021-02-05,72000,32,0,4,6.8,4,0,No
+EMP1470,37,Male,Engineering,Bachelor,Onsite,7.4,9.1,2019-02-06,67500,9,31,6,6.9,4,0,No
+EMP1471,31,Female,Customer Support,Bachelor,Onsite,3.3,8.2,2023-03-14,50000,11,46,9,5.5,4,0,No
+EMP1472,32,Male,Customer Support,Master,Onsite,5.7,6.7,2020-10-19,37500,25,55,5,4.0,4,1,Yes
+EMP1473,35,Male,Finance,Master,Hybrid,11.6,12.5,2014-11-26,101500,11,5,2,7.5,3,2,No
+EMP1474,39,Female,Marketing,Bachelor,Onsite,10.1,14.3,2016-05-27,64000,5,21,2,8.3,4,0,No
+EMP1475,31,Male,HR,Master,Hybrid,2.8,7.5,2023-09-12,61000,2,20,3,6.7,3,0,No
+EMP1476,42,Male,Sales,Master,Hybrid,9.4,11.8,2017-02-06,87000,2,34,1,8.8,4,0,No
+EMP1477,25,Female,Engineering,PhD,Remote,2.3,2.5,2024-03-13,53500,15,15,3,6.9,3,1,No
+EMP1478,34,Female,Engineering,PhD,Onsite,6.0,10.4,2020-07-01,91000,10,56,3,9.4,5,1,No
+EMP1479,53,Female,Engineering,Master,Onsite,4.3,6.7,2022-03-13,60000,4,33,3,7.5,5,3,No
+EMP1480,36,Male,Operations,Master,Onsite,14.8,14.8,2011-09-15,59500,18,30,3,5.3,4,1,No
+EMP1481,45,Male,Engineering,Bachelor,Onsite,5.1,10.8,2021-05-26,79000,18,54,4,7.3,4,1,No
+EMP1482,35,Female,Engineering,Bachelor,Onsite,5.0,10.2,2021-07-01,69000,10,32,5,7.7,4,0,No
+EMP1483,38,Male,Finance,Bachelor,Hybrid,4.7,7.5,2021-10-18,55000,19,38,3,5.9,3,0,No
+EMP1484,34,Male,Engineering,Master,Onsite,8.5,9.9,2018-01-01,86000,2,21,6,6.4,4,0,No
+EMP1485,33,Male,Engineering,Bachelor,Onsite,6.7,10.5,2019-10-19,57500,8,13,8,7.3,4,0,No
+EMP1486,28,Male,Finance,Master,Onsite,2.8,4.4,2023-09-12,61000,11,23,10,6.7,4,0,Yes
+EMP1487,37,Female,Sales,Bachelor,Hybrid,8.2,9.8,2018-04-20,54000,3,63,5,5.8,5,4,Yes
+EMP1488,28,Female,Marketing,Bachelor,Remote,5.2,5.5,2021-04-19,45000,13,41,6,7.1,5,2,No
+EMP1489,39,Female,Customer Support,Bachelor,Hybrid,6.4,9.9,2020-02-06,43500,16,36,5,5.6,4,2,Yes
+EMP1490,42,Male,Engineering,Bachelor,Hybrid,14.0,19.4,2012-07-03,120000,1,18,7,7.1,4,1,No
+EMP1491,37,Male,Customer Support,Bachelor,Hybrid,6.7,10.0,2019-10-19,40000,20,45,6,5.6,5,2,No
+EMP1492,32,Male,Customer Support,Bachelor,Hybrid,3.9,5.2,2022-08-06,24000,11,13,0,7.8,4,1,No
+EMP1493,37,Male,Operations,Master,Onsite,14.5,14.8,2012-01-03,69500,7,10,5,8.4,4,0,No
+EMP1494,32,Male,Marketing,Bachelor,Hybrid,9.3,9.5,2017-03-14,54000,2,24,5,8.6,5,2,Yes
+EMP1495,41,Male,Marketing,Diploma,Hybrid,7.1,10.2,2019-05-26,41000,14,59,2,6.7,4,1,No
+EMP1496,21,Male,Marketing,Diploma,Onsite,0.4,0.4,2026-02-04,25000,3,59,4,7.2,3,0,No
+EMP1497,31,Male,Marketing,Bachelor,Hybrid,6.2,8.1,2020-04-19,47000,11,26,2,6.9,4,1,No
+EMP1498,21,Female,Engineering,Bachelor,Hybrid,0.2,0.2,2026-04-18,31500,4,23,5,5.8,3,0,No
+EMP1499,23,Male,Customer Support,Master,Hybrid,1.7,1.7,2024-10-18,30500,7,9,9,5.7,4,2,Yes
+EMP1500,44,Male,Finance,Master,Onsite,12.0,14.6,2014-07-03,81500,14,33,5,6.1,3,3,No
+EMP1501,41,Female,Operations,Bachelor,Hybrid,6.6,8.9,2019-11-25,44000,7,34,0,8.5,4,1,No
+EMP1502,29,Female,Sales,Bachelor,Remote,5.5,6.4,2020-12-30,44500,20,43,1,7.5,4,0,No
+EMP1503,23,Female,Engineering,Bachelor,Onsite,1.0,1.0,2025-06-30,46000,16,45,8,4.8,5,0,No
+EMP1504,21,Male,HR,Bachelor,Onsite,0.1,0.1,2026-05-25,26500,3,29,6,6.6,4,1,No
+EMP1505,30,Female,HR,Master,Onsite,8.7,8.7,2017-10-20,56000,2,40,5,6.7,4,1,No
+EMP1506,52,Male,Sales,Bachelor,Onsite,9.6,12.6,2016-11-25,60500,4,22,6,6.9,4,1,No
+EMP1507,37,Male,Sales,Master,Remote,10.2,14.3,2016-04-20,83000,7,40,4,7.3,4,0,Yes
+EMP1508,30,Male,Engineering,Bachelor,Hybrid,6.1,7.2,2020-05-26,71500,30,25,6,7.4,5,0,No
+EMP1509,37,Male,Finance,Bachelor,Onsite,9.6,11.7,2016-11-25,72500,24,38,5,5.9,4,1,Yes
+EMP1510,22,Male,Sales,Bachelor,Onsite,0.4,0.4,2026-02-04,33000,5,37,5,6.8,4,1,No
+EMP1511,32,Male,Customer Support,Bachelor,Remote,10.7,10.7,2015-10-21,45000,5,33,9,7.6,5,3,No
+EMP1512,35,Female,Engineering,PhD,Onsite,9.8,11.7,2016-09-13,87000,18,43,4,5.5,4,1,No
+EMP1513,33,Male,Sales,Bachelor,Hybrid,8.8,10.4,2017-09-13,52000,12,10,5,6.9,4,1,No
+EMP1514,40,Male,Sales,Master,Onsite,8.5,11.7,2018-01-01,69000,18,17,6,7.4,3,1,No
+EMP1515,37,Male,Finance,Master,Onsite,6.5,12.9,2020-01-01,74500,18,28,4,8.0,4,2,No
+EMP1516,39,Male,HR,Bachelor,Hybrid,3.8,6.7,2022-09-12,38000,4,12,8,5.8,4,1,No
+EMP1517,29,Male,Marketing,Bachelor,Onsite,3.8,6.3,2022-09-12,35500,2,26,7,5.1,3,0,No
+EMP1518,41,Male,Customer Support,Bachelor,Hybrid,5.1,7.1,2021-05-26,29500,11,27,8,6.5,4,0,No
+EMP1519,46,Male,Sales,Bachelor,Onsite,10.9,13.4,2015-08-09,64000,9,50,2,8.0,5,0,No
+EMP1520,27,Female,Marketing,Master,Hybrid,5.4,5.4,2021-02-05,48000,1,34,3,7.9,4,0,No
+EMP1521,27,Female,Engineering,Bachelor,Hybrid,2.7,4.5,2023-10-18,47000,2,46,9,8.1,5,1,No
+EMP1522,44,Male,Engineering,Master,Hybrid,7.0,9.4,2019-07-02,79000,16,36,8,5.5,3,1,No
+EMP1523,33,Female,HR,Bachelor,Onsite,8.8,10.6,2017-09-13,50000,7,25,3,6.1,4,1,No
+EMP1524,45,Female,Engineering,Bachelor,Hybrid,4.8,7.7,2021-09-12,71000,16,34,7,4.4,4,0,No
+EMP1525,31,Female,Marketing,Master,Remote,9.4,9.4,2017-02-06,59000,3,42,5,7.6,5,3,No
+EMP1526,45,Female,Marketing,Bachelor,Onsite,7.4,11.0,2019-02-06,61500,12,49,4,4.2,3,3,No
+EMP1527,35,Female,Operations,Master,Onsite,3.9,6.2,2022-08-06,47000,14,30,4,7.6,4,0,No
+EMP1528,36,Female,Finance,Bachelor,Hybrid,5.1,12.0,2021-05-26,57500,12,9,6,8.6,4,0,Yes
+EMP1529,46,Female,Marketing,PhD,Onsite,14.2,18.3,2012-04-21,101000,5,8,7,7.9,4,1,Yes
+EMP1530,31,Male,Sales,Master,Hybrid,4.0,7.4,2022-07-01,49000,4,27,6,5.6,4,0,No
+EMP1531,27,Male,Engineering,Master,Hybrid,4.4,4.8,2022-02-05,59500,3,0,6,8.0,3,1,No
+EMP1532,31,Male,Engineering,Bachelor,Onsite,3.2,6.4,2023-04-19,53000,8,57,7,8.7,5,1,No
+EMP1533,37,Male,Marketing,Master,Hybrid,5.3,10.4,2021-03-14,66500,15,40,8,7.4,5,0,No
+EMP1534,22,Male,Customer Support,Bachelor,Hybrid,0.9,0.9,2025-08-06,19500,18,23,6,7.1,5,1,No
+EMP1535,39,Male,Engineering,Master,Onsite,4.8,10.3,2021-09-12,82000,4,16,5,6.9,4,0,No
+EMP1536,30,Female,Finance,Bachelor,Remote,1.9,5.4,2024-08-05,52000,7,46,3,6.4,4,0,No
+EMP1537,43,Male,Operations,Bachelor,Onsite,9.0,14.2,2017-07-02,65000,30,16,6,5.3,3,0,No
+EMP1538,21,Female,Operations,Bachelor,Onsite,0.4,0.4,2026-02-04,24000,33,18,10,2.3,2,0,Yes
+EMP1539,28,Male,Finance,Bachelor,Hybrid,3.2,4.6,2023-04-19,46000,6,21,4,9.6,4,1,No
+EMP1540,21,Male,Marketing,Bachelor,Onsite,0.2,0.2,2026-04-18,29000,16,34,3,5.8,4,0,No
+EMP1541,28,Female,Marketing,Master,Hybrid,6.9,6.9,2019-08-08,63500,15,41,2,7.7,4,0,No
+EMP1542,36,Female,Operations,Bachelor,Onsite,11.1,13.2,2015-05-27,47000,20,49,2,5.2,5,0,Yes
+EMP1543,33,Female,Engineering,Master,Hybrid,10.6,11.0,2015-11-26,76000,2,47,4,6.2,4,2,No
+EMP1544,32,Female,Customer Support,Diploma,Onsite,8.8,9.8,2017-09-13,47500,5,32,5,8.4,4,0,No
+EMP1545,33,Female,Engineering,Master,Hybrid,9.1,10.6,2017-05-26,80500,9,46,6,6.3,5,3,No
+EMP1546,36,Male,Operations,Master,Hybrid,7.6,11.6,2018-11-25,48000,9,23,6,7.3,5,1,No
+EMP1547,26,Male,Engineering,Bachelor,Hybrid,2.3,3.5,2024-03-13,45000,10,7,2,7.3,4,1,No
+EMP1548,39,Male,Engineering,Master,Remote,11.6,13.4,2014-11-26,67500,36,23,6,5.7,4,1,No
+EMP1549,39,Female,Engineering,Master,Hybrid,11.6,14.5,2014-11-26,101000,8,21,10,7.1,4,1,No
+EMP1550,37,Female,Sales,Master,Hybrid,14.4,14.6,2012-02-08,88000,10,23,7,7.4,3,1,No
+EMP1551,38,Male,Sales,Bachelor,Hybrid,9.8,11.1,2016-09-13,53500,10,19,9,5.9,4,1,No
+EMP1552,36,Male,Engineering,Bachelor,Remote,6.5,13.1,2020-01-01,76000,10,26,4,8.4,3,1,No
+EMP1553,49,Male,HR,Master,Hybrid,8.9,15.3,2017-08-08,82500,3,41,8,8.6,4,0,No
+EMP1554,33,Male,Sales,Bachelor,Remote,8.3,9.8,2018-03-14,45500,8,56,8,7.1,5,0,No
+EMP1555,32,Male,Operations,Master,Onsite,6.0,7.5,2020-07-01,42000,1,8,4,6.3,3,0,Yes
+EMP1556,28,Male,Customer Support,Bachelor,Hybrid,5.8,5.9,2020-09-12,31500,11,14,5,8.8,5,0,No
+EMP1557,26,Female,Marketing,Master,Hybrid,3.3,3.7,2023-03-14,39500,1,21,4,5.9,5,1,Yes
+EMP1558,25,Male,Engineering,Bachelor,Onsite,0.8,2.5,2025-09-11,43500,14,43,9,4.4,4,0,Yes
+EMP1559,27,Female,Sales,Diploma,Onsite,3.9,4.9,2022-08-06,31000,4,29,7,6.5,3,0,No
+EMP1560,33,Female,Customer Support,PhD,Remote,8.5,9.6,2018-01-01,55000,3,22,3,7.4,5,0,Yes
+EMP1561,37,Male,Engineering,Master,Onsite,14.0,14.4,2012-07-03,96000,18,42,6,8.0,5,0,No
+EMP1562,34,Male,Sales,Master,Onsite,6.9,8.9,2019-08-08,66000,5,45,6,7.8,4,1,No
+EMP1563,28,Female,Customer Support,Master,Onsite,4.6,5.0,2021-11-24,36000,8,32,6,6.4,4,2,No
+EMP1564,41,Male,Customer Support,Bachelor,Onsite,8.7,12.5,2017-10-20,46500,1,21,5,7.6,5,2,No
+EMP1565,40,Female,Sales,Bachelor,Hybrid,9.4,11.1,2017-02-06,50000,19,36,1,6.8,4,0,No
+EMP1566,33,Male,Marketing,Bachelor,Remote,3.0,5.2,2023-07-01,44000,8,29,5,9.4,4,1,Yes
+EMP1567,29,Female,HR,Bachelor,Remote,7.3,7.3,2019-03-15,43000,8,29,0,7.4,4,1,No
+EMP1568,38,Female,Operations,Bachelor,Hybrid,13.9,14.6,2012-08-08,58000,15,25,4,5.9,3,1,No
+EMP1569,35,Male,Engineering,Master,Hybrid,8.9,11.8,2017-08-08,99500,0,45,2,8.7,5,0,No
+EMP1570,23,Male,Engineering,Diploma,Onsite,1.3,1.3,2025-03-13,32000,30,35,7,1.9,3,0,Yes
+EMP1571,33,Female,Marketing,Bachelor,Remote,3.0,9.4,2023-07-01,61500,6,46,6,7.5,5,1,No
+EMP1572,36,Male,Engineering,Bachelor,Onsite,10.2,11.5,2016-04-20,89500,29,51,9,7.1,4,0,Yes
+EMP1573,27,Male,Marketing,Bachelor,Onsite,3.3,3.8,2023-03-14,41500,5,38,5,7.3,4,0,No
+EMP1574,35,Male,Sales,Bachelor,Remote,10.7,11.2,2015-10-21,53500,4,25,3,7.9,4,2,No
+EMP1575,23,Male,Customer Support,Master,Remote,0.5,0.9,2025-12-30,20000,10,47,6,7.3,4,1,No
+EMP1576,44,Female,Operations,Bachelor,Onsite,11.5,14.5,2015-01-01,67500,40,39,6,5.9,4,3,Yes
+EMP1577,43,Female,HR,Bachelor,Hybrid,6.4,10.9,2020-02-06,54000,16,68,6,8.1,5,0,No
+EMP1578,32,Male,Operations,Master,Hybrid,7.9,8.5,2018-08-07,47500,16,36,1,6.9,4,0,No
+EMP1579,37,Female,Engineering,Bachelor,Onsite,10.5,14.5,2016-01-02,98500,15,42,6,6.7,5,0,No
+EMP1580,21,Male,HR,Master,Onsite,0.2,0.2,2026-04-18,28000,8,36,7,3.7,3,0,Yes
+EMP1581,25,Male,Engineering,Bachelor,Onsite,2.2,2.6,2024-04-18,43000,28,31,4,6.2,4,3,No
+EMP1582,32,Female,Customer Support,Bachelor,Hybrid,9.6,9.9,2016-11-25,43000,13,28,2,7.1,4,2,No
+EMP1583,26,Female,Operations,Bachelor,Onsite,3.4,3.6,2023-02-05,29500,3,36,1,6.8,4,0,No
+EMP1584,39,Male,Customer Support,PhD,Hybrid,3.8,6.9,2022-09-12,46000,3,39,5,6.5,4,0,Yes
+EMP1585,49,Male,Customer Support,Bachelor,Onsite,8.3,14.4,2018-03-14,56000,11,48,4,7.6,5,0,No
+EMP1586,25,Male,Customer Support,Bachelor,Remote,1.8,2.3,2024-09-11,26000,3,36,3,6.9,4,0,No
+EMP1587,28,Female,Engineering,Bachelor,Hybrid,5.0,5.2,2021-07-01,62500,12,26,5,6.9,5,0,No
+EMP1588,36,Male,Customer Support,Master,Remote,10.4,12.2,2016-02-07,59000,14,27,3,6.9,3,0,No
+EMP1589,46,Male,Finance,Master,Onsite,3.1,4.8,2023-05-25,53500,10,13,9,7.0,3,0,No
+EMP1590,25,Female,Sales,Bachelor,Hybrid,2.7,3.0,2023-10-18,28500,2,55,3,5.8,4,1,No
+EMP1591,36,Male,Finance,Master,Hybrid,11.8,13.2,2014-09-14,72000,3,24,6,8.4,4,1,No
+EMP1592,48,Male,Sales,Master,Onsite,12.2,17.1,2014-04-21,96000,10,46,2,6.5,4,3,No
+EMP1593,22,Male,Sales,Bachelor,Onsite,0.2,0.2,2026-04-18,25000,26,36,5,4.2,3,0,Yes
+EMP1594,24,Male,Engineering,Bachelor,Onsite,1.3,1.8,2025-03-13,41000,10,36,7,7.3,4,0,No
+EMP1595,31,Male,Engineering,Bachelor,Onsite,5.4,7.8,2021-02-05,65500,20,30,3,5.0,3,0,No
+EMP1596,30,Female,HR,PhD,Onsite,3.1,4.3,2023-05-25,60000,10,21,8,7.6,5,1,No
+EMP1597,40,Female,Customer Support,Bachelor,Onsite,8.0,14.5,2018-07-02,46000,4,18,0,6.9,5,0,Yes
+EMP1598,36,Female,Marketing,Bachelor,Onsite,3.9,8.7,2022-08-06,47000,14,56,2,4.3,4,1,No
+EMP1599,21,Female,Finance,Bachelor,Hybrid,0.1,0.1,2026-05-25,32500,1,34,7,8.7,4,1,No
+EMP1600,38,Male,Sales,Diploma,Onsite,11.0,12.9,2015-07-03,57500,13,48,3,6.7,5,1,No
+EMP1601,30,Male,HR,Master,Onsite,3.7,4.9,2022-10-19,43500,11,51,4,6.7,4,0,No
+EMP1602,44,Female,Engineering,Bachelor,Hybrid,11.5,17.0,2015-01-01,106500,7,26,4,9.2,4,2,No
+EMP1603,29,Male,Operations,Master,Onsite,1.9,5.8,2024-08-05,40500,4,38,5,8.4,4,0,No
+EMP1604,29,Female,Engineering,Bachelor,Onsite,5.2,6.0,2021-04-19,57500,7,33,5,7.0,4,1,No
+EMP1605,38,Female,Operations,Bachelor,Onsite,7.7,9.4,2018-10-20,50000,6,16,6,7.4,4,0,No
+EMP1606,40,Male,Operations,Diploma,Onsite,12.6,16.8,2013-11-26,52500,9,29,4,7.0,4,2,No
+EMP1607,37,Male,Finance,Master,Hybrid,12.4,13.3,2014-02-07,91500,5,40,5,7.6,4,0,No
+EMP1608,21,Male,Customer Support,Bachelor,Onsite,0.3,0.3,2026-03-12,22000,5,25,4,4.6,4,2,Yes
+EMP1609,38,Male,Sales,Diploma,Onsite,10.5,14.0,2016-01-02,63000,1,27,1,7.6,4,3,No
+EMP1610,26,Male,Customer Support,Master,Remote,1.9,2.5,2024-08-05,30500,2,30,4,8.8,4,0,No
+EMP1611,36,Male,Operations,Bachelor,Remote,10.0,11.0,2016-07-02,53500,23,62,7,6.9,4,0,No
+EMP1612,23,Female,Operations,Bachelor,Onsite,0.5,0.6,2025-12-30,24500,7,6,6,5.1,4,1,Yes
+EMP1613,37,Female,Marketing,Bachelor,Onsite,8.2,13.9,2018-04-20,59500,6,39,6,8.1,4,0,No
+EMP1614,28,Female,Operations,Master,Hybrid,2.4,3.9,2024-02-05,45500,7,28,6,6.7,5,2,No
+EMP1615,24,Male,Customer Support,Bachelor,Hybrid,2.7,2.7,2023-10-18,28500,20,23,9,3.5,3,1,Yes
+EMP1616,39,Male,Sales,Bachelor,Hybrid,8.3,15.4,2018-03-14,63000,4,28,3,8.7,4,4,No
+EMP1617,36,Male,Operations,Bachelor,Onsite,10.1,12.7,2016-05-27,56000,5,41,7,5.9,3,1,No
+EMP1618,29,Male,Operations,Bachelor,Onsite,3.9,5.7,2022-08-06,29000,16,42,3,7.6,5,0,Yes
+EMP1619,45,Female,HR,Bachelor,Onsite,6.5,11.0,2020-01-01,50000,9,35,10,7.8,5,1,No
+EMP1620,31,Male,Customer Support,Bachelor,Remote,3.6,6.1,2022-11-24,37000,11,47,2,6.5,5,1,No
+EMP1621,34,Male,Sales,Bachelor,Remote,12.1,12.1,2014-05-28,61500,11,50,1,7.7,5,1,No
+EMP1622,36,Female,Finance,Bachelor,Onsite,12.6,13.8,2013-11-26,74500,14,43,2,9.3,5,0,No
+EMP1623,29,Male,Engineering,Master,Hybrid,2.5,5.9,2023-12-31,45000,3,24,3,8.4,5,0,No
+EMP1624,38,Male,Engineering,Diploma,Onsite,12.0,14.0,2014-07-03,68000,15,39,7,6.7,4,0,No
+EMP1625,30,Male,Operations,Bachelor,Hybrid,4.8,6.2,2021-09-12,41500,5,39,6,10.0,5,1,No
+EMP1626,31,Female,Sales,Master,Remote,2.1,7.7,2024-05-25,61500,1,21,3,8.0,4,1,No
+EMP1627,44,Female,Sales,Master,Hybrid,9.3,11.7,2017-03-14,79000,11,10,2,8.0,4,4,No
+EMP1628,26,Male,Engineering,Master,Onsite,1.5,3.5,2024-12-29,54000,15,4,6,5.2,3,0,Yes
+EMP1629,21,Female,HR,Bachelor,Hybrid,0.2,0.2,2026-04-18,26500,7,33,8,4.8,3,0,No
+EMP1630,46,Female,Operations,Bachelor,Onsite,11.4,17.0,2015-02-07,55500,21,36,5,5.5,4,0,No
+EMP1631,53,Female,Customer Support,Bachelor,Hybrid,6.1,12.2,2020-05-26,43500,4,15,9,7.2,4,2,No
+EMP1632,31,Male,Engineering,Bachelor,Onsite,9.1,9.1,2017-05-26,57500,17,47,4,6.5,3,1,Yes
+EMP1633,21,Male,Finance,Bachelor,Remote,0.4,0.4,2026-02-04,27000,7,34,4,5.3,3,1,No
+EMP1634,32,Female,HR,Bachelor,Onsite,9.5,9.9,2016-12-31,45000,7,51,8,7.3,4,2,No
+EMP1635,32,Male,Marketing,Bachelor,Onsite,7.6,8.7,2018-11-25,60500,1,37,1,6.4,5,2,Yes
+EMP1636,33,Female,Sales,Bachelor,Onsite,10.7,10.8,2015-10-21,57000,15,17,6,6.9,4,1,No
+EMP1637,26,Female,Sales,Bachelor,Onsite,2.4,3.3,2024-02-05,39500,10,38,7,7.3,5,2,No
+EMP1638,38,Male,HR,Bachelor,Onsite,9.6,12.8,2016-11-25,54500,12,41,6,6.0,5,0,No
+EMP1639,38,Female,Finance,Master,Hybrid,9.2,13.8,2017-04-20,68000,3,24,1,6.6,4,1,No
+EMP1640,23,Female,HR,Master,Onsite,1.8,1.8,2024-09-11,40000,9,12,5,8.1,4,0,No
+EMP1641,39,Female,HR,Bachelor,Onsite,5.0,9.0,2021-07-01,37500,7,33,2,7.4,4,1,No
+EMP1642,49,Male,Operations,Bachelor,Onsite,9.9,16.5,2016-08-07,59500,15,18,3,6.5,4,1,Yes
+EMP1643,35,Female,Operations,Bachelor,Onsite,11.2,11.6,2015-04-21,52000,13,48,3,7.9,5,1,No
+EMP1644,31,Male,Sales,Diploma,Remote,5.0,7.1,2021-07-01,42500,22,26,5,6.2,4,0,No
+EMP1645,33,Female,Operations,Master,Remote,10.7,10.9,2015-10-21,53500,26,56,10,5.3,4,1,No
+EMP1646,39,Female,Operations,Bachelor,Onsite,7.5,14.1,2018-12-31,46500,9,2,4,5.4,4,1,No
+EMP1647,21,Female,Engineering,Bachelor,Hybrid,0.2,0.2,2026-04-18,33500,15,34,8,6.1,3,0,Yes
+EMP1648,35,Male,Finance,Bachelor,Hybrid,9.3,12.2,2017-03-14,63000,6,52,1,8.2,5,1,No
+EMP1649,31,Male,Sales,Bachelor,Remote,5.4,6.7,2021-02-05,43500,14,20,1,8.2,3,1,No
+EMP1650,48,Male,Operations,Bachelor,Onsite,3.2,6.8,2023-04-19,46000,10,30,6,6.4,5,2,No
+EMP1651,33,Male,Engineering,Bachelor,Onsite,3.1,9.9,2023-05-25,60500,7,26,4,8.2,4,1,No
+EMP1652,47,Male,Marketing,Master,Hybrid,5.3,11.9,2021-03-14,70500,9,22,5,7.1,5,2,No
+EMP1653,26,Female,Engineering,Bachelor,Remote,4.1,4.1,2022-05-26,51000,24,35,6,5.3,3,0,No
+EMP1654,38,Male,Finance,Bachelor,Hybrid,13.7,14.9,2012-10-21,86000,15,14,5,5.7,4,1,No
+EMP1655,36,Female,Customer Support,Diploma,Hybrid,9.5,11.8,2016-12-31,37000,5,30,8,6.4,5,2,No
+EMP1656,27,Female,Sales,Bachelor,Onsite,1.7,2.5,2024-10-18,40000,21,39,5,4.1,4,2,Yes
+EMP1657,35,Male,Customer Support,Bachelor,Hybrid,8.8,12.3,2017-09-13,44000,3,29,5,9.5,4,0,No
+EMP1658,43,Female,Customer Support,Bachelor,Remote,13.3,19.2,2013-03-16,61500,4,18,4,8.2,4,1,No
+EMP1659,32,Female,Customer Support,Master,Onsite,8.8,9.4,2017-09-13,38000,14,46,3,5.9,4,3,No
+EMP1660,21,Male,Engineering,Bachelor,Hybrid,0.2,0.2,2026-04-18,27000,1,42,4,9.0,4,2,No
+EMP1661,34,Male,Operations,Bachelor,Onsite,3.9,7.4,2022-08-06,44500,11,17,4,4.9,3,0,Yes
+EMP1662,27,Female,Engineering,Diploma,Hybrid,5.5,5.5,2020-12-30,49000,9,14,1,6.8,5,0,No
+EMP1663,31,Female,Sales,Diploma,Hybrid,8.8,8.9,2017-09-13,48500,22,19,5,8.2,3,1,Yes
+EMP1664,33,Female,Customer Support,Bachelor,Hybrid,2.9,7.6,2023-08-07,33500,3,40,11,6.9,4,0,No
+EMP1665,21,Female,Marketing,Master,Remote,0.4,0.4,2026-02-04,40000,3,36,4,10.0,5,1,No
+EMP1666,22,Female,Finance,Bachelor,Onsite,0.3,0.3,2026-03-12,31500,24,43,4,6.0,4,2,No
+EMP1667,38,Male,Sales,Bachelor,Onsite,3.8,10.9,2022-09-12,62000,6,27,1,8.4,4,1,No
+EMP1668,30,Female,Operations,Master,Onsite,7.3,7.5,2019-03-15,147789,24,19,3,7.0,4,0,No
+EMP1669,21,Male,Operations,Diploma,Onsite,0.3,0.3,2026-03-12,27000,8,45,5,6.2,4,2,Yes
+EMP1670,40,Female,HR,Bachelor,Onsite,8.0,12.4,2018-07-02,55000,4,24,2,6.5,4,0,No
+EMP1671,36,Male,Customer Support,Bachelor,Onsite,13.8,13.9,2012-09-14,44500,17,35,6,5.8,4,0,Yes
+EMP1672,29,Male,Engineering,Master,Onsite,7.0,7.0,2019-07-02,57500,40,10,8,3.4,4,0,No
+EMP1673,24,Female,Engineering,Bachelor,Onsite,0.7,1.5,2025-10-18,50000,26,24,3,5.3,5,0,Yes
+EMP1674,40,Male,Marketing,Master,Onsite,10.4,12.8,2016-02-07,74000,5,46,2,7.3,4,0,No
+EMP1675,37,Female,Customer Support,Master,Hybrid,12.3,13.1,2014-03-15,56500,7,22,2,9.1,3,1,No
+EMP1676,52,Male,Engineering,Master,Onsite,9.6,16.0,2016-11-25,151000,5,43,3,9.3,5,3,No
+EMP1677,37,Female,Engineering,PhD,Hybrid,14.8,14.9,2011-09-15,122000,6,0,7,10.0,5,0,No
+EMP1678,37,Female,Engineering,Master,Remote,11.2,13.6,2015-04-21,81000,5,24,4,5.6,5,0,No
+EMP1679,33,Male,Customer Support,Master,Hybrid,3.4,8.3,2023-02-05,42000,5,30,2,5.7,4,1,No
+EMP1680,40,Female,Engineering,Master,Onsite,5.4,11.7,2021-02-05,77500,12,56,1,6.4,5,1,No
+EMP1681,39,Male,HR,Master,Onsite,12.9,15.8,2013-08-09,72000,8,16,9,8.7,5,1,No
+EMP1682,43,Female,Customer Support,Master,Hybrid,15.0,19.7,2011-07-04,65000,12,41,2,6.9,5,1,No
+EMP1683,30,Female,Engineering,Master,Hybrid,2.5,6.0,2023-12-31,60500,12,47,2,5.3,5,1,No
+EMP1684,31,Female,Finance,Bachelor,Onsite,2.8,6.0,2023-09-12,42500,12,22,8,5.9,3,0,No
+EMP1685,30,Male,Finance,Bachelor,Onsite,7.3,7.6,2019-03-15,66500,13,27,4,5.3,4,0,Yes
+EMP1686,40,Male,Operations,Bachelor,Hybrid,3.8,7.5,2022-09-12,44500,7,34,3,5.5,4,2,No
+EMP1687,45,Female,Sales,Master,Onsite,3.8,7.7,2022-09-12,56500,7,11,3,9.0,4,1,No
+EMP1688,31,Female,Sales,Bachelor,Hybrid,9.1,9.1,2017-05-26,59500,46,26,5,4.1,4,0,Yes
+EMP1689,31,Male,Engineering,Master,Onsite,8.4,8.7,2018-02-06,80000,7,50,3,7.4,5,2,No
+EMP1690,36,Male,Operations,Master,Onsite,13.6,13.8,2012-11-26,68500,18,39,5,6.2,4,0,No
+EMP1691,32,Male,Operations,PhD,Hybrid,7.9,8.4,2018-08-07,65500,3,30,3,7.4,5,1,No
+EMP1692,41,Female,Engineering,Bachelor,Onsite,6.9,10.0,2019-08-08,71500,19,34,6,5.3,4,0,No
+EMP1693,21,Male,Sales,Master,Hybrid,0.5,0.5,2025-12-30,38500,4,40,3,6.8,4,0,Yes
+EMP1694,28,Male,Customer Support,Master,Onsite,3.1,4.9,2023-05-25,38500,8,43,3,6.8,4,0,No
+EMP1695,28,Female,Engineering,Master,Onsite,2.9,5.3,2023-08-07,63500,3,24,6,8.8,3,1,No
+EMP1696,21,Male,Sales,Master,Remote,0.5,0.5,2025-12-30,34500,7,53,7,8.1,5,1,Yes
+EMP1697,27,Female,Finance,Bachelor,Onsite,4.5,4.9,2021-12-31,56500,7,50,4,5.5,4,0,No
+EMP1698,27,Male,Sales,Bachelor,Onsite,5.5,5.5,2020-12-30,42000,6,41,2,7.7,4,1,No
+EMP1699,32,Female,Engineering,Bachelor,Remote,3.6,5.3,2022-11-24,57000,15,20,11,7.4,3,0,No
+EMP1700,42,Female,HR,PhD,Hybrid,14.4,19.3,2012-02-08,105500,16,18,5,6.8,4,2,No
+EMP1701,32,Female,Engineering,Bachelor,Hybrid,7.6,8.1,2018-11-25,59500,5,27,10,7.6,4,0,No
+EMP1702,26,Male,Finance,Master,Onsite,3.7,3.9,2022-10-19,46000,7,33,5,7.2,4,0,No
+EMP1703,34,Male,Operations,Master,Onsite,12.1,12.1,2014-05-28,59000,2,7,3,7.3,3,2,No
+EMP1704,42,Female,Finance,Bachelor,Hybrid,7.6,11.1,2018-11-25,61500,8,39,4,7.8,4,1,No
+EMP1705,27,Male,Engineering,Bachelor,Onsite,4.7,4.9,2021-10-18,44500,4,50,4,5.9,5,3,No
+EMP1706,27,Male,Operations,Bachelor,Onsite,4.3,4.6,2022-03-13,33500,11,40,6,8.3,4,0,No
+EMP1707,38,Male,Engineering,Master,Hybrid,12.5,13.3,2014-01-02,96500,13,23,8,5.4,3,2,No
+EMP1708,32,Female,Operations,Bachelor,Onsite,10.1,10.1,2016-05-27,57000,2,21,5,7.8,4,1,No
+EMP1709,39,Female,Sales,Bachelor,Onsite,11.2,12.7,2015-04-21,68500,10,36,1,7.2,5,0,No
+EMP1710,34,Female,Operations,Master,Onsite,3.3,5.5,2023-03-14,32000,22,30,4,6.0,4,1,Yes
+EMP1711,39,Female,Engineering,Bachelor,Onsite,5.2,10.2,2021-04-19,76500,16,38,5,5.8,4,1,No
+EMP1712,26,Male,Engineering,Master,Hybrid,4.8,4.8,2021-09-12,56500,5,40,12,8.6,4,2,No
+EMP1713,34,Male,HR,Bachelor,Remote,12.7,12.7,2013-10-20,61000,7,47,5,7.4,4,2,No
+EMP1714,32,Male,Engineering,Bachelor,Onsite,10.7,10.7,2015-10-21,72500,11,16,4,5.5,3,1,No
+EMP1715,25,Female,Engineering,Bachelor,Onsite,0.9,1.3,2025-08-06,40000,10,35,7,5.1,3,0,No
+EMP1716,22,Male,Operations,Bachelor,Hybrid,0.5,0.5,2025-12-30,26000,3,27,3,7.1,5,1,No
+EMP1717,39,Female,Operations,Bachelor,Onsite,12.1,15.7,2014-05-28,62000,5,31,5,5.3,4,0,No
+EMP1718,31,Female,Engineering,Master,Hybrid,8.0,8.8,2018-07-02,89500,9,44,5,9.6,5,0,No
+EMP1719,26,Male,Customer Support,Bachelor,Remote,1.3,2.7,2025-03-13,26000,9,46,8,7.9,5,0,Yes
+EMP1720,33,Female,Operations,Bachelor,Hybrid,8.3,9.0,2018-03-14,52500,7,52,6,9.1,5,2,No
+EMP1721,42,Male,Customer Support,Bachelor,Onsite,4.7,10.8,2021-10-18,47000,1,38,4,9.0,4,1,No
+EMP1722,21,Female,Marketing,Bachelor,Remote,0.3,0.3,2026-03-12,31000,5,30,4,6.7,4,1,No
+EMP1723,23,Female,Marketing,Master,Onsite,0.8,0.9,2025-09-11,28000,22,28,6,4.3,3,0,Yes
+EMP1724,27,Female,Finance,Bachelor,Remote,1.5,2.8,2024-12-29,46500,10,8,3,4.1,4,0,No
+EMP1725,45,Male,Marketing,PhD,Hybrid,4.0,5.8,2022-07-01,55000,8,51,4,6.7,5,2,No
+EMP1726,36,Male,Customer Support,Bachelor,Hybrid,13.9,14.0,2012-08-08,52500,4,27,5,9.3,5,0,No
+EMP1727,40,Male,Engineering,Bachelor,Remote,11.9,17.0,2014-08-08,83500,7,39,5,7.0,5,2,No
+EMP1728,25,Male,Sales,Bachelor,Hybrid,3.8,3.8,2022-09-12,34500,1,42,4,7.0,5,0,No
+EMP1729,26,Male,Engineering,Diploma,Onsite,2.9,3.4,2023-08-07,51500,5,15,5,6.2,3,2,No
+EMP1730,37,Male,Customer Support,Master,Onsite,8.0,12.6,2018-07-02,46500,9,19,3,6.9,4,2,Yes
+EMP1731,34,Female,Sales,Bachelor,Hybrid,6.3,10.8,2020-03-13,67500,8,54,4,8.8,5,0,No
+EMP1732,38,Male,Marketing,Bachelor,Hybrid,10.4,13.4,2016-02-07,63500,4,36,5,5.9,4,1,No
+EMP1733,33,Male,Operations,Master,Onsite,5.8,9.8,2020-09-12,52500,10,24,2,5.0,4,0,No
+EMP1734,36,Female,Customer Support,Bachelor,Hybrid,12.0,12.9,2014-07-03,46000,8,30,7,8.6,5,3,No
+EMP1735,35,Female,Engineering,Master,Hybrid,11.8,12.3,2014-09-14,76500,6,47,2,8.4,5,2,No
+EMP1736,40,Female,Operations,PhD,Onsite,13.5,16.2,2013-01-01,85000,15,45,2,6.5,5,1,No
+EMP1737,40,Female,Customer Support,Master,Onsite,5.9,10.1,2020-08-06,41000,8,11,5,8.3,3,1,No
+EMP1738,22,Female,Engineering,Master,Onsite,0.6,0.6,2025-11-23,42000,8,55,2,5.0,4,2,No
+EMP1739,21,Female,Operations,Master,Onsite,0.2,0.2,2026-04-18,33000,3,46,7,7.7,3,0,Yes
+EMP1740,42,Male,Sales,Bachelor,Onsite,3.5,7.3,2022-12-30,51000,5,30,6,6.8,3,0,No
+EMP1741,43,Female,Marketing,Master,Onsite,11.5,15.3,2015-01-01,65000,5,15,2,7.8,4,1,No
+EMP1742,26,Male,Finance,Diploma,Onsite,3.2,3.7,2023-04-19,40500,4,47,5,4.1,4,0,No
+EMP1743,21,Male,Engineering,Master,Onsite,0.4,0.4,2026-02-04,43500,2,39,3,6.6,4,0,Yes
+EMP1744,35,Male,Engineering,PhD,Hybrid,3.8,9.4,2022-09-12,86000,26,12,5,7.2,4,1,No
+EMP1745,41,Male,Engineering,Bachelor,Onsite,14.9,16.8,2011-08-10,102000,25,29,7,6.3,5,1,No
+EMP1746,47,Female,Engineering,Master,Remote,14.9,18.7,2011-08-10,112500,9,76,7,9.7,5,0,No
+EMP1747,38,Male,Marketing,Master,Remote,8.6,13.3,2017-11-25,62500,9,32,3,8.7,5,0,No
+EMP1748,31,Male,Sales,Bachelor,Hybrid,8.9,8.9,2017-08-08,67000,10,22,2,6.1,4,2,No
+EMP1749,27,Male,Engineering,Bachelor,Remote,2.4,4.1,2024-02-05,50000,9,18,2,8.1,4,1,Yes
+EMP1750,34,Female,Marketing,Master,Remote,10.3,11.2,2016-03-14,65000,9,57,4,6.3,4,1,No
+EMP1751,32,Male,Marketing,PhD,Onsite,9.9,10.0,2016-08-07,69500,11,44,2,6.8,5,3,No
+EMP1752,26,Female,Finance,Bachelor,Hybrid,4.3,4.3,2022-03-13,52000,8,52,3,7.8,5,1,No
+EMP1753,49,Female,Customer Support,Bachelor,Onsite,12.7,18.5,2013-10-20,53500,12,35,8,5.5,3,1,No
+EMP1754,47,Male,Sales,Master,Hybrid,8.6,14.9,2017-11-25,67000,4,50,5,8.5,4,1,No
+EMP1755,43,Female,Operations,Bachelor,Hybrid,12.8,16.5,2013-09-14,59000,10,20,5,6.5,4,1,No
+EMP1756,27,Male,Engineering,Bachelor,Onsite,4.5,4.7,2021-12-31,61500,52,34,5,3.1,3,1,Yes
+EMP1757,40,Male,Operations,Diploma,Onsite,4.6,10.2,2021-11-24,46000,21,36,2,6.4,4,0,No
+EMP1758,39,Female,Customer Support,Bachelor,Remote,4.4,9.3,2022-02-05,38000,8,51,3,6.1,4,0,No
+EMP1759,37,Female,Operations,Bachelor,Onsite,12.3,14.0,2014-03-15,68500,5,36,7,6.2,5,3,No
+EMP1760,43,Male,Finance,Master,Onsite,10.5,15.2,2016-01-02,97500,7,23,4,8.7,4,1,No
+EMP1761,39,Female,Marketing,Bachelor,Onsite,9.2,15.0,2017-04-20,65000,14,33,4,6.6,5,1,No
+EMP1762,40,Male,Sales,Master,Hybrid,13.9,15.3,2012-08-08,80000,12,9,3,5.7,4,1,No
+EMP1763,39,Male,Marketing,Bachelor,Hybrid,10.9,14.5,2015-08-09,68500,1,0,4,8.8,3,2,No
+EMP1764,37,Female,Operations,Bachelor,Hybrid,7.8,10.0,2018-09-13,44000,2,44,0,6.9,5,1,No
+EMP1765,21,Female,Customer Support,Diploma,Onsite,0.3,0.3,2026-03-12,18500,2,27,2,4.9,4,0,Yes
+EMP1766,35,Female,HR,Bachelor,Onsite,9.6,11.9,2016-11-25,58000,10,28,6,3.9,4,3,Yes
+EMP1767,30,Male,Engineering,Bachelor,Onsite,7.3,7.7,2019-03-15,51000,2,44,5,8.1,5,1,Yes
+EMP1768,24,Female,Finance,Bachelor,Hybrid,2.0,2.0,2024-06-30,37500,3,52,5,6.2,4,1,Yes
+EMP1769,47,Female,Engineering,Diploma,Hybrid,9.1,15.7,2017-05-26,73500,9,39,1,6.0,3,0,No
+EMP1770,47,Female,Engineering,Bachelor,Hybrid,11.7,17.6,2014-10-21,108500,22,59,7,7.8,5,0,No
+EMP1771,44,Male,Sales,Master,Onsite,11.5,16.0,2015-01-01,67500,11,39,6,7.6,5,0,No
+EMP1772,36,Male,Operations,Bachelor,Hybrid,13.0,13.9,2013-07-03,55000,8,36,5,6.2,5,0,No
+EMP1773,44,Male,Engineering,Master,Onsite,3.8,7.8,2022-09-12,68000,18,35,6,7.2,5,0,Yes
+EMP1774,34,Male,Engineering,Master,Hybrid,10.5,11.6,2016-01-02,97500,38,14,5,8.0,5,1,No
+EMP1775,36,Male,Engineering,Bachelor,Hybrid,9.2,10.7,2017-04-20,72000,11,45,6,8.7,5,1,No
+EMP1776,26,Male,Customer Support,Bachelor,Hybrid,1.3,2.4,2025-03-13,32000,2,0,4,8.4,4,0,No
+EMP1777,37,Female,Marketing,Bachelor,Hybrid,11.1,12.8,2015-05-27,66500,3,24,5,8.0,5,1,No
+EMP1778,34,Male,Engineering,Diploma,Remote,10.1,10.6,2016-05-27,58500,5,32,6,7.1,4,0,No
+EMP1779,24,Female,Engineering,Bachelor,Onsite,1.9,2.0,2024-08-05,44500,6,21,4,6.6,4,0,No
+EMP1780,34,Male,Finance,Bachelor,Onsite,10.9,11.3,2015-08-09,63000,5,26,3,7.6,4,0,No
+EMP1781,33,Female,Sales,Bachelor,Onsite,5.3,9.0,2021-03-14,60000,9,58,4,5.3,3,0,Yes
+EMP1782,47,Male,Finance,Bachelor,Hybrid,5.4,8.1,2021-02-05,48000,2,47,7,6.6,4,0,No
+EMP1783,41,Male,Sales,Master,Hybrid,7.2,9.5,2019-04-20,57500,2,22,8,6.0,4,0,Yes
+EMP1784,34,Female,Customer Support,Master,Hybrid,6.9,11.4,2019-08-08,52500,11,25,7,7.1,4,2,No
+EMP1785,36,Female,Sales,Master,Hybrid,11.4,13.1,2015-02-07,87000,5,14,5,8.0,4,2,Yes
+EMP1786,34,Male,Marketing,Bachelor,Onsite,11.4,11.9,2015-02-07,45500,3,42,5,6.2,4,2,No
+EMP1787,32,Male,Engineering,Bachelor,Hybrid,8.5,9.3,2018-01-01,80000,9,29,2,8.4,3,0,No
+EMP1788,26,Female,Customer Support,Diploma,Hybrid,1.7,2.2,2024-10-18,21000,17,4,3,4.7,4,0,Yes
+EMP1789,33,Female,Customer Support,Master,Onsite,5.9,9.0,2020-08-06,35500,12,33,5,5.3,4,1,No
+EMP1790,28,Male,Operations,Bachelor,Onsite,2.3,4.5,2024-03-13,25000,17,38,2,6.4,4,1,Yes
+EMP1791,25,Male,HR,Bachelor,Onsite,3.0,3.0,2023-07-01,28500,22,45,2,6.3,5,2,Yes
+EMP1792,38,Male,Engineering,Bachelor,Onsite,6.0,12.4,2020-07-01,78000,13,31,6,5.9,4,0,No
+EMP1793,37,Female,Operations,Master,Hybrid,9.3,12.9,2017-03-14,63000,33,27,6,5.8,4,2,Yes
+EMP1794,21,Male,Operations,Bachelor,Remote,0.4,0.4,2026-02-04,28000,35,60,8,4.1,4,0,Yes
+EMP1795,33,Male,Engineering,Bachelor,Hybrid,8.8,10.0,2017-09-13,65500,3,32,5,7.4,4,1,No
+EMP1796,41,Female,HR,Bachelor,Onsite,6.6,11.7,2019-11-25,48500,1,42,4,7.2,4,0,No
+EMP1797,42,Male,HR,Bachelor,Hybrid,7.0,10.0,2019-07-02,49000,3,24,4,8.0,5,2,No
+EMP1798,42,Male,Operations,Bachelor,Hybrid,10.8,17.9,2015-09-14,67500,23,42,5,6.6,4,1,No
+EMP1799,34,Male,Marketing,Bachelor,Onsite,8.3,10.1,2018-03-14,56000,6,12,5,7.2,3,0,No
+EMP1800,28,Male,Marketing,Bachelor,Hybrid,1.9,3.2,2024-08-05,33000,5,26,28,5.7,4,0,Yes
+EMP1801,26,Male,Marketing,Master,Onsite,4.5,4.5,2021-12-31,51000,13,15,6,6.7,4,0,No
+EMP1802,37,Male,Engineering,Diploma,Onsite,9.2,12.9,2017-04-20,63000,6,24,6,7.6,5,1,No
+EMP1803,37,Female,Sales,Master,Onsite,8.7,14.3,2017-10-20,71000,8,50,6,7.8,4,0,No
+EMP1804,44,Female,Engineering,Bachelor,Onsite,5.4,12.0,2021-02-05,72000,16,23,7,5.7,2,0,Yes
+EMP1805,42,Male,Operations,Master,Remote,7.5,13.0,2018-12-31,73000,5,42,2,8.9,5,1,No
+EMP1806,33,Female,Sales,Bachelor,Onsite,5.6,10.4,2020-11-24,57000,3,53,5,5.6,4,1,No
+EMP1807,25,Male,Sales,Master,Onsite,1.7,2.6,2024-10-18,38500,7,32,4,6.0,4,0,Yes
+EMP1808,32,Female,Engineering,Bachelor,Onsite,7.2,8.4,2019-04-20,72500,12,46,4,6.4,3,0,No
+EMP1809,36,Male,Engineering,Master,Onsite,8.5,11.9,2018-01-01,114000,18,39,2,5.7,5,0,No
+EMP1810,32,Female,Finance,Bachelor,Onsite,10.0,10.0,2016-07-02,63500,3,34,2,6.9,4,2,No
+EMP1811,30,Male,Engineering,Master,Onsite,8.6,8.6,2017-11-25,87500,6,43,3,7.7,5,1,No
+EMP1812,36,Female,Engineering,Master,Hybrid,5.6,9.5,2020-11-24,89000,35,58,5,3.8,4,2,No
+EMP1813,30,Male,Operations,Bachelor,Onsite,2.5,4.4,2023-12-31,33000,21,23,4,5.0,2,0,Yes
+EMP1814,29,Female,Sales,Bachelor,Hybrid,6.6,6.9,2019-11-25,48500,7,19,4,5.1,3,0,No
+EMP1815,36,Male,Sales,Bachelor,Onsite,14.9,14.9,2011-08-10,60000,16,18,4,8.5,4,2,No
+EMP1816,31,Female,Sales,Bachelor,Hybrid,8.9,8.9,2017-08-08,52500,3,46,5,7.7,4,0,No
+EMP1817,36,Male,Operations,Bachelor,Hybrid,3.3,8.9,2023-03-14,42500,9,48,4,7.0,4,0,No
+EMP1818,36,Female,Sales,Bachelor,Onsite,6.0,9.9,2020-07-01,54000,8,24,7,6.9,4,1,No
+EMP1819,25,Female,Operations,Bachelor,Onsite,0.9,1.5,2025-08-06,26000,8,2,7,6.9,4,0,No
+EMP1820,30,Female,Customer Support,Bachelor,Remote,7.7,7.8,2018-10-20,35000,6,23,2,8.2,3,0,No
+EMP1821,45,Male,Marketing,Master,Hybrid,10.0,12.9,2016-07-02,75500,12,40,5,5.5,4,3,Yes
+EMP1822,25,Male,Sales,Bachelor,Hybrid,2.4,2.7,2024-02-05,36000,14,31,4,7.8,5,0,Yes
+EMP1823,21,Male,Operations,Master,Onsite,0.3,0.3,2026-03-12,24000,7,35,9,7.6,4,0,No
+EMP1824,21,Male,HR,Bachelor,Onsite,0.2,0.2,2026-04-18,25000,2,25,6,6.5,4,0,Yes
+EMP1825,34,Female,Sales,Bachelor,Hybrid,8.9,10.0,2017-08-08,47000,2,46,3,7.3,5,2,Yes
+EMP1826,34,Female,Finance,Diploma,Remote,2.9,9.6,2023-08-07,53500,1,37,2,4.4,4,0,No
+EMP1827,33,Female,Sales,Master,Onsite,8.6,9.2,2017-11-25,66500,21,40,3,4.6,4,1,No
+EMP1828,43,Male,Engineering,Bachelor,Hybrid,11.8,15.2,2014-09-14,90500,17,34,4,7.7,5,1,No
+EMP1829,21,Female,Sales,Master,Hybrid,0.4,0.4,2026-02-04,32000,10,39,3,7.9,4,0,No
+EMP1830,37,Female,Engineering,Bachelor,Onsite,7.0,10.6,2019-07-02,74500,6,38,5,8.0,4,1,No
+EMP1831,46,Female,Sales,Bachelor,Onsite,12.9,17.4,2013-08-09,72500,4,19,6,7.2,4,1,Yes
+EMP1832,26,Male,Finance,Bachelor,Onsite,3.9,3.9,2022-08-06,38500,15,37,4,8.0,4,0,No
+EMP1833,31,Male,Customer Support,Bachelor,Onsite,3.0,6.9,2023-07-01,37500,1,43,6,8.0,4,1,No
+EMP1834,28,Female,Engineering,Bachelor,Hybrid,2.5,4.6,2023-12-31,57500,7,48,4,6.8,5,0,No
+EMP1835,27,Male,Marketing,Bachelor,Onsite,4.3,4.8,2022-03-13,45500,16,38,9,8.4,5,1,No
+EMP1836,32,Male,HR,Bachelor,Onsite,4.7,7.9,2021-10-18,43000,5,18,6,5.5,3,1,Yes
+EMP1837,45,Female,Engineering,Bachelor,Hybrid,4.4,8.5,2022-02-05,75000,17,21,5,5.2,3,1,No
+EMP1838,48,Female,Engineering,Bachelor,Hybrid,4.9,8.5,2021-08-06,61500,10,26,5,6.6,4,0,No
+EMP1839,31,Female,Engineering,PhD,Hybrid,3.3,5.3,2023-03-14,79500,0,35,5,7.3,3,1,Yes
+EMP1840,48,Female,Engineering,Bachelor,Hybrid,8.7,13.1,2017-10-20,76000,9,30,3,7.0,5,0,No
+EMP1841,34,Male,Engineering,Diploma,Onsite,8.9,9.6,2017-08-08,57000,11,16,5,7.4,4,0,No
+EMP1842,47,Male,Sales,Master,Hybrid,5.1,8.5,2021-05-26,45000,6,16,4,7.0,3,0,Yes
+EMP1843,33,Male,Finance,Diploma,Onsite,9.2,10.4,2017-04-20,52000,2,3,4,7.1,3,0,No
+EMP1844,35,Female,Engineering,Bachelor,Onsite,5.9,7.9,2020-08-06,64000,9,0,3,6.9,3,0,No
+EMP1845,37,Male,Engineering,Master,Onsite,6.7,8.7,2019-10-19,72000,1,30,4,5.0,3,0,No
+EMP1846,58,Female,Engineering,Master,Hybrid,5.7,11.0,2020-10-19,104500,7,64,8,6.4,5,3,Yes
+EMP1847,40,Male,Finance,Master,Hybrid,12.4,15.1,2014-02-07,77500,12,57,3,6.8,4,1,No
+EMP1848,29,Female,Sales,Bachelor,Onsite,7.7,7.7,2018-10-20,47000,20,18,8,4.8,3,0,No
+EMP1849,41,Male,Finance,PhD,Remote,8.9,15.7,2017-08-08,96000,18,34,1,7.1,5,0,No
+EMP1850,31,Male,Engineering,Diploma,Hybrid,2.3,8.1,2024-03-13,50500,4,11,5,8.9,4,2,No
+EMP1851,30,Male,Engineering,PhD,Onsite,3.7,5.8,2022-10-19,85500,2,14,2,7.6,4,0,No
+EMP1852,41,Male,Customer Support,Master,Hybrid,4.9,8.0,2021-08-06,50500,8,15,7,5.6,4,0,Yes
+EMP1853,34,Female,Engineering,Master,Onsite,11.4,11.8,2015-02-07,80500,10,29,6,6.2,4,1,No
+EMP1854,36,Male,Engineering,Bachelor,Remote,4.0,9.1,2022-07-01,61500,16,29,2,8.8,4,1,No
+EMP1855,34,Male,Engineering,Bachelor,Onsite,12.7,12.7,2013-10-20,69000,6,36,6,8.8,4,1,No
+EMP1856,37,Female,Customer Support,Master,Onsite,10.1,12.2,2016-05-27,60000,7,41,6,7.5,4,2,No
+EMP1857,37,Male,Marketing,Bachelor,Onsite,9.2,10.6,2017-04-20,63500,7,27,6,5.2,3,0,No
+EMP1858,21,Male,Marketing,Bachelor,Onsite,0.4,0.4,2026-02-04,28500,5,33,7,6.8,3,0,No
+EMP1859,39,Male,Customer Support,Master,Hybrid,3.3,5.8,2023-03-14,31500,1,17,2,7.6,4,2,Yes
+EMP1860,27,Male,Engineering,Bachelor,Hybrid,4.9,4.9,2021-08-06,45500,17,13,6,6.3,3,1,No
+EMP1861,23,Female,Customer Support,Bachelor,Onsite,0.6,0.9,2025-11-23,23000,8,11,5,5.5,3,0,No
+EMP1862,34,Male,Engineering,Bachelor,Hybrid,11.3,11.4,2015-03-16,80000,18,41,5,6.5,4,0,No
+EMP1863,35,Male,Marketing,Bachelor,Remote,8.7,11.4,2017-10-20,45000,15,27,4,5.9,4,0,No
+EMP1864,29,Male,Sales,Bachelor,Hybrid,2.0,6.3,2024-06-30,45000,7,6,5,5.7,4,0,No
+EMP1865,40,Female,Sales,Bachelor,Hybrid,13.0,15.3,2013-07-03,86500,12,31,6,8.9,4,1,No
+EMP1866,24,Male,Customer Support,Master,Onsite,0.7,1.4,2025-10-18,26500,21,15,5,6.3,3,0,Yes
+EMP1867,31,Female,Engineering,Master,Onsite,3.1,7.2,2023-05-25,83500,37,55,4,4.9,5,0,No
+EMP1868,30,Male,Customer Support,Bachelor,Remote,7.5,7.7,2018-12-31,39000,9,24,4,7.3,4,1,No
+EMP1869,34,Female,Sales,Bachelor,Hybrid,7.4,9.9,2019-02-06,49500,9,42,7,7.4,5,0,No
+EMP1870,36,Male,Marketing,Master,Hybrid,13.6,13.9,2012-11-26,71000,9,47,3,9.9,5,1,No
+EMP1871,26,Male,Customer Support,Master,Remote,3.5,3.9,2022-12-30,32500,11,19,2,7.7,4,0,No
+EMP1872,39,Male,Engineering,Master,Onsite,10.5,15.5,2016-01-02,91000,21,33,6,7.4,4,1,No
+EMP1873,34,Female,Customer Support,Bachelor,Hybrid,5.6,11.3,2020-11-24,38500,9,40,3,6.8,4,0,Yes
+EMP1874,21,Female,Finance,Master,Onsite,0.2,0.2,2026-04-18,45000,24,34,4,4.9,3,1,Yes
+EMP1875,21,Male,Operations,Bachelor,Onsite,0.5,0.5,2025-12-30,23500,32,37,6,6.0,4,0,Yes
+EMP1876,34,Male,Engineering,Bachelor,Hybrid,3.7,8.7,2022-10-19,75000,11,13,6,8.0,5,1,No
+EMP1877,32,Female,Finance,Master,Onsite,6.9,9.0,2019-08-08,64500,7,40,2,6.0,5,1,No
+EMP1878,33,Male,Marketing,Bachelor,Remote,5.0,9.3,2021-07-01,52000,5,25,7,8.0,5,0,No
+EMP1879,34,Male,HR,Bachelor,Onsite,5.3,10.2,2021-03-14,55500,11,37,3,7.4,4,2,No
+EMP1880,36,Male,Engineering,Bachelor,Hybrid,10.1,13.3,2016-05-27,75500,8,45,3,5.2,4,1,No
+EMP1881,41,Female,Engineering,Bachelor,Hybrid,12.6,15.4,2013-11-26,94500,7,41,3,6.9,5,1,No
+EMP1882,26,Female,Operations,Bachelor,Hybrid,4.1,4.1,2022-05-26,27000,16,37,3,6.4,5,1,No
+EMP1883,25,Female,Engineering,Master,Remote,3.6,3.6,2022-11-24,59000,4,41,8,5.5,4,0,Yes
+EMP1884,26,Female,Operations,Bachelor,Onsite,2.2,3.3,2024-04-18,24500,21,42,2,3.3,3,2,Yes
+EMP1885,36,Male,Customer Support,Bachelor,Onsite,8.6,12.5,2017-11-25,44000,11,53,6,6.0,5,2,No
+EMP1886,43,Male,Engineering,Master,Onsite,3.1,9.1,2023-05-25,85500,31,32,6,6.2,4,1,No
+EMP1887,31,Male,Engineering,Bachelor,Onsite,8.0,8.5,2018-07-02,70000,13,34,12,7.2,5,2,No
+EMP1888,21,Male,Marketing,Master,Remote,0.2,0.2,2026-04-18,28000,12,45,4,8.3,4,0,No
+EMP1889,21,Male,Engineering,Bachelor,Hybrid,0.3,0.3,2026-03-12,32500,20,25,4,6.0,3,1,No
+EMP1890,28,Male,Finance,Bachelor,Onsite,2.3,3.5,2024-03-13,39500,17,13,6,5.4,4,0,Yes
+EMP1891,30,Male,Marketing,Bachelor,Onsite,7.7,7.8,2018-10-20,49500,8,39,11,5.2,4,1,Yes
+EMP1892,31,Female,Finance,Master,Hybrid,8.5,8.9,2018-01-01,53000,5,29,4,6.9,4,1,Yes
+EMP1893,34,Male,Sales,Bachelor,Hybrid,11.7,11.8,2014-10-21,61500,9,15,5,7.9,4,2,No
+EMP1894,32,Male,Marketing,Master,Onsite,2.6,9.1,2023-11-24,61500,15,39,2,7.2,4,0,No
+EMP1895,42,Female,Finance,Bachelor,Hybrid,14.9,16.8,2011-08-10,79500,16,52,3,7.3,5,0,No
+EMP1896,29,Female,Engineering,Bachelor,Hybrid,3.2,5.9,2023-04-19,60000,2,9,2,8.2,3,1,No
+EMP1897,28,Female,Finance,Bachelor,Hybrid,3.1,4.8,2023-05-25,48000,40,46,8,6.1,5,0,Yes
+EMP1898,38,Female,Customer Support,Diploma,Onsite,6.0,11.5,2020-07-01,34500,5,0,0,6.6,3,0,No
+EMP1899,22,Female,Marketing,Bachelor,Hybrid,0.4,0.4,2026-02-04,23000,13,26,4,7.7,4,1,No
+EMP1900,37,Male,HR,Bachelor,Onsite,9.6,13.4,2016-11-25,60500,19,58,2,5.2,4,1,No
+EMP1901,35,Male,Sales,Bachelor,Onsite,5.5,11.8,2020-12-30,55000,7,27,4,6.7,4,0,No
+EMP1902,33,Female,Engineering,Bachelor,Hybrid,6.2,9.1,2020-04-19,62500,24,33,4,5.6,4,1,No
+EMP1903,46,Male,Engineering,Bachelor,Hybrid,10.9,12.9,2015-08-09,84500,2,43,8,8.9,5,3,No
+EMP1904,29,Male,Engineering,Bachelor,Onsite,7.0,7.0,2019-07-02,71000,24,8,7,4.8,3,1,No
+EMP1905,49,Male,Customer Support,Diploma,Remote,11.3,16.9,2015-03-16,45500,15,33,5,6.3,5,2,No
+EMP1906,32,Male,Engineering,Bachelor,Onsite,7.4,8.8,2019-02-06,70500,15,33,2,4.5,4,0,Yes
+EMP1907,24,Male,Operations,Bachelor,Hybrid,1.0,1.6,2025-06-30,24500,21,58,5,6.3,4,0,No
+EMP1908,35,Male,Engineering,Bachelor,Remote,11.9,12.6,2014-08-08,81500,33,15,6,7.4,4,1,No
+EMP1909,26,Female,Sales,Bachelor,Hybrid,1.1,2.5,2025-05-24,36000,19,27,4,7.0,4,0,No
+EMP1910,28,Female,Sales,Master,Hybrid,2.9,5.2,2023-08-07,58000,7,19,2,8.1,4,0,No
+EMP1911,37,Male,Sales,Bachelor,Hybrid,3.7,9.4,2022-10-19,51500,9,18,3,7.9,4,0,No
+EMP1912,38,Female,Operations,Bachelor,Hybrid,11.0,14.5,2015-07-03,57500,9,48,6,7.9,4,2,No
+EMP1913,29,Male,Customer Support,Master,Hybrid,4.0,6.1,2022-07-01,43000,6,32,2,7.7,3,3,No
+EMP1914,41,Female,Customer Support,Bachelor,Hybrid,10.8,17.4,2015-09-14,54500,14,24,3,7.4,4,0,No
+EMP1915,43,Female,Engineering,Bachelor,Onsite,7.2,12.1,2019-04-20,67500,9,25,4,6.1,4,1,No
+EMP1916,45,Male,Operations,Master,Hybrid,8.5,15.5,2018-01-01,96000,20,24,9,6.8,4,2,No
+EMP1917,38,Female,Engineering,Master,Onsite,8.5,10.6,2018-01-01,73000,10,25,1,7.0,5,4,No
+EMP1918,44,Female,Customer Support,Master,Remote,3.5,8.6,2022-12-30,43000,8,14,5,6.7,2,1,No
+EMP1919,21,Female,Finance,Diploma,Onsite,0.3,0.3,2026-03-12,29500,4,28,6,4.8,4,0,No
+EMP1920,32,Female,Sales,Bachelor,Onsite,7.8,9.0,2018-09-13,55500,13,27,4,5.0,4,1,No
+EMP1921,27,Male,Engineering,PhD,Remote,3.8,4.3,2022-09-12,67000,2,21,5,8.2,4,0,No
+EMP1922,35,Male,Engineering,Master,Onsite,3.6,8.3,2022-11-24,72500,25,34,3,6.8,4,1,No
+EMP1923,30,Female,Engineering,Bachelor,Onsite,6.6,7.2,2019-11-25,59000,45,35,8,4.2,4,0,Yes
+EMP1924,33,Female,Customer Support,Bachelor,Hybrid,5.4,10.1,2021-02-05,35500,8,24,8,9.8,5,0,No
+EMP1925,48,Female,Operations,Bachelor,Onsite,3.2,6.8,2023-04-19,53000,11,30,4,5.5,3,0,No
+EMP1926,33,Male,Customer Support,Bachelor,Onsite,3.9,6.2,2022-08-06,32000,2,62,7,7.2,4,0,No
+EMP1927,37,Female,Engineering,Master,Hybrid,9.0,12.6,2017-07-02,97500,7,62,3,9.4,5,0,No
+EMP1928,32,Male,Finance,Bachelor,Onsite,4.9,7.3,2021-08-06,52000,15,17,5,7.3,4,1,No
+EMP1929,35,Female,Engineering,Bachelor,Onsite,10.6,11.2,2015-11-26,71000,23,19,3,6.7,4,1,No
+EMP1930,34,Male,Finance,Bachelor,Onsite,5.1,9.2,2021-05-26,56500,9,17,5,7.8,4,1,No
+EMP1931,37,Female,Sales,Bachelor,Onsite,12.3,13.9,2014-03-15,56000,14,47,8,6.4,5,1,No
+EMP1932,43,Female,Sales,Bachelor,Onsite,6.4,9.0,2020-02-06,53000,4,26,3,8.8,5,0,No
+EMP1933,46,Male,Finance,Bachelor,Onsite,10.5,15.4,2016-01-02,74500,10,35,5,8.3,3,0,No
+EMP1934,36,Male,Engineering,Bachelor,Hybrid,12.6,13.4,2013-11-26,94000,29,60,8,5.4,4,0,Yes
+EMP1935,38,Male,HR,Master,Hybrid,7.6,13.5,2018-11-25,59500,12,32,4,7.3,4,1,No
+EMP1936,25,Female,Marketing,Bachelor,Onsite,0.9,1.9,2025-08-06,30500,22,42,4,3.6,4,0,Yes
+EMP1937,33,Female,Engineering,Bachelor,Onsite,7.5,8.8,2018-12-31,59500,33,39,7,6.7,5,0,Yes
+EMP1938,41,Male,Customer Support,Bachelor,Remote,14.9,18.5,2011-08-10,68000,11,24,10,7.6,3,1,No
+EMP1939,40,Male,HR,Diploma,Hybrid,14.6,16.6,2011-11-27,52000,0,47,7,9.1,4,1,No
+EMP1940,36,Male,Operations,Bachelor,Onsite,5.7,7.5,2020-10-19,45500,23,20,5,5.4,3,0,Yes
+EMP1941,41,Male,Marketing,Diploma,Hybrid,12.1,17.4,2014-05-28,70000,2,51,4,5.8,5,0,No
+EMP1942,38,Female,Operations,Bachelor,Onsite,7.1,9.8,2019-05-26,47500,0,24,5,10.0,5,0,No
+EMP1943,43,Female,Operations,Bachelor,Hybrid,4.9,10.9,2021-08-06,43000,1,25,3,7.5,5,1,No
+EMP1944,36,Male,Customer Support,Master,Remote,11.0,13.1,2015-07-03,45500,17,17,2,5.4,4,0,No
+EMP1945,31,Female,Marketing,Bachelor,Remote,6.0,8.6,2020-07-01,56000,11,19,3,8.4,5,2,No
+EMP1946,37,Male,Engineering,Bachelor,Onsite,9.5,14.3,2016-12-31,73000,13,26,6,8.9,5,1,No
+EMP1947,21,Female,Engineering,Bachelor,Onsite,0.4,0.4,2026-02-04,39500,17,0,6,5.6,3,0,Yes
+EMP1948,37,Male,Marketing,Bachelor,Onsite,7.0,12.9,2019-07-02,62500,1,29,2,7.2,4,0,No
+EMP1949,21,Female,Engineering,Bachelor,Onsite,0.4,0.4,2026-02-04,39500,9,25,6,6.6,4,1,No
+EMP1950,21,Female,Engineering,Diploma,Onsite,0.2,0.2,2026-04-18,33500,6,43,3,5.2,3,1,No
+EMP1951,37,Male,Engineering,Bachelor,Hybrid,3.5,8.4,2022-12-30,58000,12,38,4,6.1,3,0,No
+EMP1952,38,Female,Finance,Bachelor,Onsite,7.5,9.4,2018-12-31,53500,9,22,4,8.6,4,0,No
+EMP1953,25,Female,Engineering,PhD,Remote,3.8,3.8,2022-09-12,72500,16,26,6,6.9,4,0,No
+EMP1954,29,Male,Marketing,PhD,Onsite,4.7,5.3,2021-10-18,52500,13,29,7,5.4,4,1,No
+EMP1955,44,Male,Operations,PhD,Onsite,4.3,6.6,2022-03-13,39500,2,53,5,6.4,5,1,No
+EMP1956,30,Female,Operations,Bachelor,Remote,6.8,7.3,2019-09-13,45500,9,20,7,8.3,4,2,No
+EMP1957,51,Male,Sales,Bachelor,Hybrid,14.6,21.3,2011-11-27,77500,8,22,6,5.3,3,1,No
+EMP1958,34,Male,Finance,Bachelor,Onsite,12.0,12.0,2014-07-03,72000,2,16,2,7.7,4,0,No
+EMP1959,37,Male,Finance,Bachelor,Hybrid,9.9,13.8,2016-08-07,87000,2,11,1,10.0,5,0,No
+EMP1960,46,Female,HR,Diploma,Onsite,7.5,13.8,2018-12-31,51500,2,36,6,9.3,4,1,No
+EMP1961,35,Male,Marketing,Bachelor,Onsite,9.3,11.9,2017-03-14,66500,14,35,5,7.1,4,0,No
+EMP1962,26,Male,Engineering,Bachelor,Hybrid,4.3,4.3,2022-03-13,52000,2,50,4,8.9,5,0,No
+EMP1963,33,Female,Customer Support,Bachelor,Onsite,10.7,10.9,2015-10-21,51000,2,47,4,8.5,4,0,No
+EMP1964,34,Male,Engineering,Bachelor,Hybrid,11.1,11.7,2015-05-27,67000,12,66,6,6.9,5,2,No
+EMP1965,24,Female,Operations,Master,Onsite,1.7,1.9,2024-10-18,34000,15,31,3,6.9,3,0,No
+EMP1966,32,Male,Finance,Bachelor,Hybrid,3.2,8.9,2023-04-19,64000,7,28,6,9.3,4,1,No
+EMP1967,28,Female,Engineering,Master,Hybrid,4.6,5.5,2021-11-24,62000,4,14,8,6.1,3,3,No
+EMP1968,41,Female,Operations,Bachelor,Onsite,4.9,9.5,2021-08-06,157233,3,42,9,7.7,5,2,No
+EMP1969,34,Male,Engineering,Bachelor,Onsite,3.2,9.8,2023-04-19,66000,12,34,3,7.0,4,1,No
+EMP1970,32,Female,Operations,Bachelor,Onsite,6.6,8.4,2019-11-25,57500,10,41,5,6.7,4,0,No
+EMP1971,33,Male,Finance,Bachelor,Hybrid,8.7,10.5,2017-10-20,82000,5,16,4,7.8,5,2,No
+EMP1972,36,Male,Engineering,Bachelor,Hybrid,13.2,13.4,2013-04-21,84500,20,37,4,7.1,4,1,No
+EMP1973,39,Male,Engineering,Bachelor,Hybrid,12.4,13.3,2014-02-07,87000,9,35,30,8.0,4,0,No
+EMP1974,27,Female,Operations,Bachelor,Onsite,5.3,5.3,2021-03-14,43500,3,34,6,8.1,3,0,No
+EMP1975,26,Male,Sales,Bachelor,Onsite,4.0,4.0,2022-07-01,35000,5,22,4,7.1,5,1,No
+EMP1976,42,Male,Customer Support,Bachelor,Hybrid,11.4,18.5,2015-02-07,49000,11,49,1,6.6,5,0,No
+EMP1977,31,Male,Operations,Master,Onsite,2.1,3.5,2024-05-25,44500,9,61,2,5.5,3,0,Yes
+EMP1978,23,Male,Marketing,Diploma,Hybrid,1.4,1.4,2025-02-04,28000,11,16,6,5.9,3,0,No
+EMP1979,37,Male,Engineering,Bachelor,Onsite,4.4,7.4,2022-02-05,60000,18,42,6,6.4,4,0,No
+EMP1980,37,Male,Operations,Bachelor,Onsite,3.7,10.7,2022-10-19,50500,9,0,4,5.8,3,1,No
+EMP1981,23,Male,Customer Support,Bachelor,Hybrid,0.7,0.8,2025-10-18,17000,7,41,5,7.5,4,1,No
+EMP1982,36,Male,Engineering,Bachelor,Hybrid,12.9,13.1,2013-08-09,79000,8,6,2,8.0,4,0,No
+EMP1983,40,Female,Sales,Bachelor,Hybrid,11.9,13.2,2014-08-08,60000,11,25,3,8.2,5,1,No
+EMP1984,37,Male,Engineering,Master,Onsite,14.4,14.8,2012-02-08,111000,8,14,5,7.0,4,0,No
+EMP1985,39,Female,Sales,Bachelor,Remote,14.7,16.7,2011-10-21,84500,10,29,6,6.8,4,3,No
+EMP1986,23,Male,Operations,Bachelor,Hybrid,1.8,1.8,2024-09-11,31500,13,44,2,7.6,4,2,No
+EMP1987,36,Male,HR,Bachelor,Remote,4.6,8.1,2021-11-24,49000,1,6,2,7.8,4,0,No
+EMP1988,32,Male,Finance,Master,Hybrid,9.9,10.0,2016-08-07,59500,11,27,6,6.8,3,0,No
+EMP1989,30,Male,Sales,Master,Hybrid,7.8,7.9,2018-09-13,63000,8,25,5,8.0,4,0,No
+EMP1990,41,Male,Engineering,Master,Hybrid,13.5,16.6,2013-01-01,114500,25,54,5,7.7,5,1,No
+EMP1991,45,Female,Engineering,Master,Onsite,4.8,9.8,2021-09-12,93000,4,38,2,6.3,5,1,No
+EMP1992,47,Male,Operations,Master,Onsite,4.4,7.4,2022-02-05,63000,13,16,3,8.0,4,1,No
+EMP1993,44,Male,Marketing,Bachelor,Hybrid,14.1,19.1,2012-05-28,63500,5,25,4,7.0,4,0,No
+EMP1994,33,Female,Sales,Master,Onsite,4.1,9.8,2022-05-26,61500,1,54,10,9.2,5,1,No
+EMP1995,37,Male,Operations,Bachelor,Onsite,7.4,8.9,2019-02-06,42000,1,42,3,5.5,3,2,Yes
+EMP1996,40,Male,Engineering,Bachelor,Remote,8.5,11.4,2018-01-01,76500,29,19,2,6.6,3,0,No
+EMP1997,35,Male,Engineering,Bachelor,Onsite,4.2,7.0,2022-04-19,60000,13,28,1,6.2,4,0,No
+EMP1998,35,Male,Engineering,Bachelor,Hybrid,3.0,5.3,2023-07-01,53000,9,29,5,4.8,4,0,Yes
+EMP1999,40,Male,Customer Support,Bachelor,Hybrid,14.9,15.9,2011-08-10,59000,2,24,6,8.3,4,2,No
